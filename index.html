@@ -1,168 +1,784 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sami Khan Electric Service | Bhiwandi</title>
-<meta name="description" content="Sami Khan Electric Service - electrical repair, wiring, installation and maintenance in Bhiwandi, Thane.">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--dark:#08111f;--dark2:#101d30;--yellow:#ffca28;--white:#fff;--muted:#9eabbc;--bg:#f5f7fa;--text:#101827}
-html{scroll-behavior:smooth}
-body{font-family:Inter,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.55}
-a{text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
-header{position:sticky;top:0;z-index:50;background:rgba(8,17,31,.96);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid #ffffff16}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between}
-.logo{display:flex;align-items:center;gap:11px;font-weight:900;font-size:20px}
-.logo-mark{width:42px;height:42px;border-radius:12px;background:var(--yellow);color:#08111f;display:grid;place-items:center;font-size:23px}
-.logo small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;margin-top:-2px}
-nav{display:flex;gap:25px;font-weight:700;font-size:14px}nav a{color:#fff}
-.nav-call{background:var(--yellow);color:#08111f!important;padding:11px 16px;border-radius:10px}
-.hero{background:radial-gradient(circle at 85% 20%,#213b5e 0,#101d30 34%,#08111f 70%);color:#fff;overflow:hidden}
-.hero-grid{min-height:650px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px}
-.tag{display:inline-block;color:var(--yellow);font-size:13px;font-weight:900;letter-spacing:2px;text-transform:uppercase;border:1px solid #ffca2840;padding:8px 12px;border-radius:30px}
-h1{font-size:clamp(44px,6vw,74px);line-height:1.02;margin:18px 0 20px;letter-spacing:-2px}
-h1 span{color:var(--yellow)}
-.hero p{font-size:19px;color:#c4cfdb;max-width:640px}
-.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.btn{padding:14px 20px;border-radius:11px;font-weight:900;display:inline-block}
-.btn-yellow{background:var(--yellow);color:#08111f}.btn-dark{border:1px solid #ffffff38;color:#fff;background:#ffffff0d}
-.trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;color:#dce4ed;font-size:13px}
-.trust b{color:#fff;display:block;font-size:16px}
-.hero-card{background:#fff;color:var(--text);border-radius:24px;padding:30px;box-shadow:0 25px 70px #0007;position:relative}
-.hero-card:before{content:"";position:absolute;inset:-2px;border-radius:26px;background:linear-gradient(135deg,var(--yellow),transparent 45%);z-index:-1}
-.electric-icon{font-size:64px;margin-bottom:10px}.hero-card h2{font-size:27px}.hero-card p{color:#687487;font-size:15px;margin-top:7px}
-.quick{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
-.quick a{padding:13px;border-radius:10px;text-align:center;font-weight:800;background:#f2f5f8;color:#111}.quick a:first-child{background:var(--yellow)}
-section{padding:78px 0}.heading{text-align:center;max-width:720px;margin:0 auto 38px}.eyebrow{color:#9a7100;font-weight:900;letter-spacing:2px;font-size:12px;text-transform:uppercase}.heading h2{font-size:42px;line-height:1.1;margin:9px 0}.heading p{color:#667386}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.service{background:#fff;border:1px solid #e5e9ef;border-radius:18px;padding:27px;transition:.2s;box-shadow:0 7px 25px #18283a0b}
-.service:hover{transform:translateY(-4px);box-shadow:0 14px 35px #18283a16}
-.service-icon{width:52px;height:52px;border-radius:14px;background:#fff3c4;display:grid;place-items:center;font-size:27px;margin-bottom:17px}
-.service h3{font-size:19px;margin-bottom:6px}.service p{color:#6d798a;font-size:14px}
-.band{background:var(--dark);color:#fff}.band-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.band h2{font-size:42px;line-height:1.1}.band p{color:#b7c2d0;margin-top:13px}
-.points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.point{padding:14px;border:1px solid #ffffff17;border-radius:12px;background:#ffffff08}.point b{display:block}.point span{font-size:13px;color:#9eabbc}
-.contact{background:#fff}.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:25px}.contact-box{background:#f6f8fb;border:1px solid #e2e7ee;border-radius:20px;padding:30px}
-.contact-box h3{font-size:24px;margin-bottom:15px}.detail{padding:14px 0;border-bottom:1px solid #dde3ea}.detail:last-child{border:0}.detail b{display:block;font-size:13px;color:#738094;text-transform:uppercase;letter-spacing:1px}.detail a{color:#101827;font-weight:800}
-.form{display:grid;gap:12px}.form input,.form textarea{width:100%;border:1px solid #d7dee7;border-radius:10px;padding:14px;font:inherit;background:#fff}.form textarea{min-height:110px;resize:vertical}.form button{border:0;cursor:pointer;font:inherit}
-footer{background:#050c16;color:#9eabbc;padding:30px 0;text-align:center}.footer-title{color:#fff;font-weight:900;font-size:18px;margin-bottom:5px}
-.float{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:10px}.float a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:22px;font-weight:900;box-shadow:0 10px 25px #0004}.wa{background:#25d366;color:#fff}.call{background:var(--yellow);color:#111}
-@media(max-width:820px){nav{display:none}.hero-grid,.band-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{padding:55px 0;min-height:auto}.hero-card{margin-top:10px}.services{grid-template-columns:1fr 1fr}h1{letter-spacing:-1px}}
-@media(max-width:520px){section{padding:58px 0}.services{grid-template-columns:1fr}.heading h2,.band h2{font-size:33px}.quick{grid-template-columns:1fr}.trust{gap:18px}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sami Khan Electric Service | Local Electrician in Bhiwandi</title>
+  <meta name="description" content="Professional electrical repair, wiring, installation and maintenance for homes, shops and local businesses in Bhiwandi, Thane. Call +91 8459772770." />
+
+  <!-- Open Graph / WhatsApp Share Preview -->
+  <meta property="og:title" content="Sami Khan Electric Service | Bhiwandi" />
+  <meta property="og:description" content="Fast & reliable electrical repair, wiring, lights, fans & maintenance in Bhiwandi, Thane. Call or WhatsApp now!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://electricianservice787.github.io/" />
+
+  <style>
+    :root {
+      --primary: #f59e0b;
+      --primary-dark: #d97706;
+      --dark: #0f172a;
+      --dark-card: #1e293b;
+      --text: #334155;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Header / Navbar */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      color: var(--dark);
+      font-size: 1rem;
+      letter-spacing: 0.3px;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      background: #fef3c7;
+      color: var(--primary-dark);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-size: 1.2rem;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.8px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary-dark);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--dark);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      color: var(--white);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: var(--white);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-dark);
+    }
+
+    .btn-dark {
+      background: var(--dark);
+      color: var(--white);
+    }
+
+    .btn-dark:hover {
+      background: #1e293b;
+    }
+
+    .btn-outline {
+      background: var(--white);
+      color: var(--dark);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--dark);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: var(--white);
+      padding: 64px 0;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.18);
+      color: #fcd34d;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+      margin-bottom: 24px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 12px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+    }
+
+    .stat-box strong {
+      display: block;
+      color: var(--white);
+      font-size: 0.95rem;
+    }
+
+    .stat-box span {
+      color: #94a3b8;
+    }
+
+    .hero-card {
+      background: var(--white);
+      color: var(--dark);
+      padding: 26px;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .hero-card h2 {
+      font-size: 1.35rem;
+      margin-bottom: 6px;
+    }
+
+    .hero-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+
+    .quick-list {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .quick-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg);
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    /* Sections */
+    section {
+      padding: 64px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 38px;
+    }
+
+    .section-label {
+      color: var(--primary-dark);
+      font-weight: 800;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .section-head h2 {
+      color: var(--dark);
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      margin: 6px 0 10px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    .service-icon {
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .service-card h3 {
+      color: var(--dark);
+      margin-bottom: 8px;
+      font-size: 1.12rem;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    /* About */
+    .about-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .about-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .feature-pill {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 14px;
+      border-radius: 12px;
+    }
+
+    .feature-pill strong {
+      display: block;
+      color: var(--dark);
+      font-size: 0.95rem;
+      margin-bottom: 2px;
+    }
+
+    .feature-pill span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .contact-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .contact-card h3 {
+      color: var(--dark);
+      margin-bottom: 18px;
+      font-size: 1.25rem;
+    }
+
+    .info-row {
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-row:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .info-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .info-value {
+      font-weight: 700;
+      color: var(--dark);
+      word-break: break-word;
+    }
+
+    .info-value a:hover {
+      color: var(--primary-dark);
+      text-decoration: underline;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: var(--bg);
+    }
+
+    .form-group textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    .form-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .form-actions .btn {
+      flex: 1;
+      min-width: 160px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--dark);
+      color: #cbd5e1;
+      padding: 28px 0;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: var(--white);
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 860px) {
+      .hero-grid,
+      .about-box,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .services-grid,
+      .hero-stats,
+      .about-features {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 44px 0;
+      }
+
+      .about-box,
+      .contact-card,
+      .hero-card {
+        padding: 22px;
+      }
+    }
+  </style>
 </head>
 <body>
 
-<header>
-<div class="wrap nav">
-<a class="logo" href="#">
- <div class="logo-mark">⚡</div>
- <div>SAMI KHAN<small>ELECTRIC SERVICE • BHIWANDI</small></div>
-</a>
-<nav><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a><a class="nav-call" href="tel:+918459772770">Call Now</a></nav>
-</div>
-</header>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <span class="brand-icon">⚡</span>
+        <span>
+          SAMI KHAN ELECTRIC SERVICE
+          <span class="brand-sub">BHIWANDI • THANE</span>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:+918459772770" class="btn btn-primary">📞 Call Now</a>
+      </nav>
+    </div>
+  </header>
 
-<main>
-<section class="hero">
-<div class="wrap hero-grid">
-<div>
- <div class="tag">⚡ Local Electrician • Bhiwandi</div>
- <h1>Power problems?<br><span>We fix them.</span></h1>
- <p>Professional electrical repair, wiring, installation and maintenance for homes, shops and local businesses in Bhiwandi, Thane.</p>
- <div class="buttons">
-  <a class="btn btn-yellow" href="tel:+918459772770">📞 Call Electrician</a>
-  <a class="btn btn-dark" target="_blank" href="https://wa.me/918459772770?text=Hello%20Sami%20Khan%2C%20I%20need%20electrician%20service.">💬 WhatsApp</a>
- </div>
- <div class="trust">
-  <div><b>2 Contact Numbers</b>Easy to reach</div>
-  <div><b>Bhiwandi</b>Thane, Maharashtra</div>
-  <div><b>Quick Enquiry</b>Call or WhatsApp</div>
- </div>
-</div>
-<div class="hero-card">
- <div class="electric-icon">⚡</div>
- <h2>Sami Khan Electrician</h2>
- <p>Electrical service for residential and commercial requirements.</p>
- <div class="quick">
-  <a href="tel:+918459772770">📞 8459772770</a>
-  <a href="tel:+919552703806">📞 9552703806</a>
- </div>
- <div class="quick">
-  <a href="#contact">Get a Quote</a>
-  <a target="_blank" href="https://wa.me/918459772770?text=Hello%20Sami%20Khan%2C%20please%20share%20details%20for%20electrician%20service.">Message</a>
- </div>
-</div>
-</div>
-</section>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">⚡ Local Electrician • Bhiwandi</span>
+        <h1>Power problems? We fix them fast.</h1>
+        <p>
+          Professional electrical repair, wiring, installation and maintenance for homes,
+          shops and local businesses in Bhiwandi, Thane.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:+918459772770" class="btn btn-primary">📞 Call Electrician</a>
+          <a href="https://wa.me/918459772770?text=Namaste%20Sami%20Khan%20Electric%20Service%2C%20mujhe%20electrician%20service%20ke%20baare%20mein%20jankari%20chahiye." target="_blank" rel="noopener" class="btn btn-whatsapp">💬 WhatsApp</a>
+          <a href="mailto:ELECTRICIANSERVICE787@GMAIL.COM?subject=Electrician%20Service%20Inquiry&body=Namaste%2C%20mujhe%20Bhiwandi%20mein%20electrician%20service%20chahiye." class="btn btn-outline">✉️ Email Us</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <strong>2 Contact Numbers</strong>
+            <span>Easy to reach anytime</span>
+          </div>
+          <div class="stat-box">
+            <strong>Bhiwandi Local</strong>
+            <span>Thane, Maharashtra</span>
+          </div>
+          <div class="stat-box">
+            <strong>Quick Enquiry</strong>
+            <span>Call, WhatsApp or Email</span>
+          </div>
+        </div>
+      </div>
 
-<section id="services">
-<div class="wrap">
-<div class="heading"><div class="eyebrow">What we do</div><h2>Complete Electric Service</h2><p>Tell us what electrical work you need and contact us directly.</p></div>
-<div class="services">
- <article class="service"><div class="service-icon">💡</div><h3>Lights & Fans</h3><p>Light, fan and fixture installation, replacement and fault checking.</p></article>
- <article class="service"><div class="service-icon">🔌</div><h3>Wiring & Sockets</h3><p>Switches, sockets, points and general wiring repair work.</p></article>
- <article class="service"><div class="service-icon">⚡</div><h3>Electrical Repair</h3><p>Help with common electrical faults and repair requirements.</p></article>
- <article class="service"><div class="service-icon">🏠</div><h3>Home Electrical</h3><p>Electrical installation and maintenance for residential work.</p></article>
- <article class="service"><div class="service-icon">🏪</div><h3>Shop & Office</h3><p>Electrical setup, repairs and maintenance for local businesses.</p></article>
- <article class="service"><div class="service-icon">🛠️</div><h3>Maintenance</h3><p>Inspection, replacement and routine electrical maintenance support.</p></article>
-</div>
-</div>
-</section>
+      <div class="hero-card">
+        <h2>Sami Khan Electrician</h2>
+        <p>Electrical service for residential and commercial requirements.</p>
+        <div class="quick-list">
+          <a href="tel:+918459772770" class="quick-item">
+            <span>📞 8459772770</span>
+            <span>Call →</span>
+          </a>
+          <a href="tel:+919552703806" class="quick-item">
+            <span>📞 9552703806</span>
+            <span>Call →</span>
+          </a>
+          <a href="mailto:ELECTRICIANSERVICE787@GMAIL.COM?subject=Electrician%20Service%20Inquiry" class="quick-item">
+            <span>✉️ Email Direct</span>
+            <span>Mail →</span>
+          </a>
+        </div>
+        <a href="#contact" class="btn btn-dark" style="width: 100%;">Get a Free Quote</a>
+      </div>
+    </div>
+  </section>
 
-<section id="about" class="band">
-<div class="wrap band-grid">
-<div><div class="eyebrow">About the service</div><h2>One place for your electrical work.</h2><p>Sami Khan Electrician provides a simple way for customers in Bhiwandi to contact an electrician for electrical repair, installation and maintenance requirements.</p></div>
-<div class="points">
- <div class="point"><b>📞 Direct Call</b><span>Two contact numbers</span></div>
- <div class="point"><b>💬 WhatsApp</b><span>Send your requirement</span></div>
- <div class="point"><b>📍 Local Service</b><span>Bhiwandi, Thane</span></div>
- <div class="point"><b>✉️ Email</b><span>Direct enquiry</span></div>
-</div>
-</div>
-</section>
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">What We Do</span>
+        <h2>Complete Electric Service</h2>
+        <p>Tell us what electrical work you need and contact us directly for quick support.</p>
+      </div>
 
-<section id="contact" class="contact">
-<div class="wrap">
-<div class="heading"><div class="eyebrow">Contact</div><h2>Need an Electrician?</h2><p>Call directly or send your requirement on WhatsApp.</p></div>
-<div class="contact-grid">
-<div class="contact-box">
- <h3>Contact Details</h3>
- <div class="detail"><b>Phone</b><a href="tel:+918459772770">+91 8459772770</a></div>
- <div class="detail"><b>Phone</b><a href="tel:+919552703806">+91 9552703806</a></div>
- <div class="detail"><b>Email</b><a href="mailto:ELECTRICIANSERVICE787@GMAIL.COM">ELECTRICIANSERVICE787@GMAIL.COM</a></div>
- <div class="detail"><b>Address</b>Near Ajay Hotel Pirani Pada, Shanti Nagar, Bhiwandi, Thane, Maharashtra</div>
-</div>
-<div class="contact-box">
- <h3>Send Enquiry</h3>
- <form class="form" onsubmit="sendWhatsApp(event)">
-  <input id="name" placeholder="Your name" required>
-  <input id="phone" placeholder="Your phone number" required>
-  <textarea id="need" placeholder="What electrical work do you need?" required></textarea>
-  <button class="btn btn-yellow" type="submit">💬 Send on WhatsApp</button>
- </form>
-</div>
-</div>
-</div>
-</section>
-</main>
+      <div class="services-grid">
+        <div class="service-card">
+          <span class="service-icon">💡</span>
+          <h3>Lights &amp; Fans</h3>
+          <p>Light, fan and fixture installation, replacement and fault checking.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🔌</span>
+          <h3>Wiring &amp; Sockets</h3>
+          <p>Switches, sockets, points and general wiring repair work.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">⚡</span>
+          <h3>Electrical Repair</h3>
+          <p>Help with common electrical faults, short circuits and repair requirements.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🏠</span>
+          <h3>Home Electrical</h3>
+          <p>Complete electrical installation and maintenance for residential work.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🏪</span>
+          <h3>Shop &amp; Office</h3>
+          <p>Electrical setup, repairs and maintenance for local businesses and shops.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🛠️</span>
+          <h3>Maintenance</h3>
+          <p>Inspection, replacement and routine electrical maintenance support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<footer><div class="footer-title">Sami Khan Electric Service</div>Bhiwandi, Thane, Maharashtra • Call: +91 8459772770 / +91 9552703806</footer>
+  <!-- About -->
+  <section id="about" style="background: #f1f5f9;">
+    <div class="container">
+      <div class="about-box">
+        <div>
+          <span class="section-label">About The Service</span>
+          <h2 style="color: var(--dark); margin: 8px 0 12px; font-size: 1.9rem;">One place for your electrical work.</h2>
+          <p style="color: var(--muted);">
+            Sami Khan Electrician provides a simple and reliable way for customers in Bhiwandi
+            to contact a local electrician for electrical repair, installation and maintenance requirements.
+          </p>
+        </div>
+        <div class="about-features">
+          <div class="feature-pill">
+            <strong>📞 Direct Call</strong>
+            <span>Two active contact numbers</span>
+          </div>
+          <div class="feature-pill">
+            <strong>💬 WhatsApp</strong>
+            <span>Send your requirement fast</span>
+          </div>
+          <div class="feature-pill">
+            <strong>📍 Local Service</strong>
+            <span>Bhiwandi, Thane area</span>
+          </div>
+          <div class="feature-pill">
+            <strong>✉️ Email</strong>
+            <span>Direct email enquiry</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<div class="float">
-<a class="wa" target="_blank" href="https://wa.me/918459772770?text=Hello%20Sami%20Khan%2C%20I%20need%20electrician%20service." aria-label="WhatsApp">☘</a>
-<a class="call" href="tel:+918459772770" aria-label="Call">☎</a>
-</div>
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">Contact</span>
+        <h2>Need an Electrician?</h2>
+        <p>Call directly, send an email, or share your requirement on WhatsApp.</p>
+      </div>
 
-<script>
-function sendWhatsApp(e){
- e.preventDefault();
- const n=document.getElementById('name').value.trim();
- const p=document.getElementById('phone').value.trim();
- const need=document.getElementById('need').value.trim();
- const msg=`Hello Sami Khan, I need electrician service.%0A%0AName: ${encodeURIComponent(n)}%0APhone: ${encodeURIComponent(p)}%0AWork needed: ${encodeURIComponent(need)}`;
- window.open('https://wa.me/918459772770?text='+msg,'_blank');
-}
-</script>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Contact Details</h3>
+
+          <div class="info-row">
+            <span class="info-label">Phone 1</span>
+            <span class="info-value"><a href="tel:+918459772770">+91 8459772770</a></span>
+          </div>
+
+          <div class="info-row">
+            <span class="info-label">Phone 2</span>
+            <span class="info-value"><a href="tel:+919552703806">+91 9552703806</a></span>
+          </div>
+
+          <div class="info-row">
+            <span class="info-label">Email</span>
+            <span class="info-value">
+              <a href="mailto:ELECTRICIANSERVICE787@GMAIL.COM?subject=Electrician%20Service%20Inquiry&body=Namaste%2C%20mujhe%20electrician%20service%20ke%20baare%20mein%20jankari%20chahiye.">
+                ELECTRICIANSERVICE787@GMAIL.COM
+              </a>
+            </span>
+          </div>
+
+          <div class="info-row">
+            <span class="info-label">Address</span>
+            <span class="info-value">
+              Near Ajay Hotel Pirani Pada, Shanti Nagar, Bhiwandi, Thane, Maharashtra
+              <br />
+              <a href="https://www.google.com/maps/search/?api=1&query=Ajay+Hotel+Pirani+Pada+Shanti+Nagar+Bhiwandi+Thane+Maharashtra" target="_blank" rel="noopener" style="color: var(--primary-dark); font-size: 0.9rem;">
+                📍 Open in Google Maps →
+              </a>
+            </span>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>Send Enquiry</h3>
+          <form id="enquiryForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Apna naam likhein" required />
+            </div>
+            <div class="form-group">
+              <label for="area">Area / Locality in Bhiwandi</label>
+              <input type="text" id="area" placeholder="e.g., Shanti Nagar, Pirani Pada" required />
+            </div>
+            <div class="form-group">
+              <label for="service">Work Type</label>
+              <select id="service">
+                <option value="Lights & Fans">Lights &amp; Fans</option>
+                <option value="Wiring & Sockets">Wiring &amp; Sockets</option>
+                <option value="Electrical Repair">Electrical Repair</option>
+                <option value="Home Electrical">Home Electrical</option>
+                <option value="Shop & Office">Shop &amp; Office</option>
+                <option value="Maintenance">Maintenance</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Problem / Message</label>
+              <textarea id="message" placeholder="Kaam ki short detail likhein..."></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-whatsapp">💬 Send on WhatsApp</button>
+              <button type="button" id="sendEmailBtn" class="btn btn-dark">✉️ Send via Email</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p><strong>Sami Khan Electric Service</strong> • Bhiwandi, Thane, Maharashtra</p>
+      <p style="margin-top: 6px;">Call: <a href="tel:+918459772770">+91 8459772770</a> / <a href="tel:+919552703806">+91 9552703806</a> | <a href="mailto:ELECTRICIANSERVICE787@GMAIL.COM">ELECTRICIANSERVICE787@GMAIL.COM</a></p>
+    </div>
+  </footer>
+
+  <script>
+    function buildEnquiryText() {
+      const name = document.getElementById('name').value.trim();
+      const area = document.getElementById('area').value.trim();
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+      return `Namaste Sami Khan Electric Service,\nName: ${name || '-'}\nArea: ${area || '-'}\nWork Type: ${service}\nDetails: ${message || '-'}`;
+    }
+
+    document.getElementById('enquiryForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const text = encodeURIComponent(buildEnquiryText());
+      window.open(`https://wa.me/918459772770?text=${text}`, '_blank');
+    });
+
+    document.getElementById('sendEmailBtn').addEventListener('click', function () {
+      const subject = encodeURIComponent('Electrician Service Enquiry - ' + document.getElementById('service').value);
+      const body = encodeURIComponent(buildEnquiryText());
+      window.location.href = `mailto:ELECTRICIANSERVICE787@GMAIL.COM?subject=${subject}&body=${body}`;
+    });
+  </script>
+
 </body>
 </html>
