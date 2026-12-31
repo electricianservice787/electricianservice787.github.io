@@ -14,16 +14,18 @@
 
   <style>
     :root {
-      --primary: #f59e0b;
-      --primary-dark: #d97706;
+      --navy: #09122c;
+      --royal: #1d4ed8;
+      --amber: #f59e0b;
+      --amber-dark: #d97706;
+      --cyan: #38bdf8;
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
       --dark: #0f172a;
-      --dark-card: #1e293b;
       --text: #334155;
       --muted: #64748b;
       --bg: #f8fafc;
       --white: #ffffff;
-      --whatsapp: #16a34a;
-      --whatsapp-dark: #15803d;
       --border: #e2e8f0;
     }
 
@@ -56,8 +58,8 @@
 
     /* Header / Navbar */
     header {
-      background: var(--white);
-      border-bottom: 1px solid var(--border);
+      background: var(--navy);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.25);
       position: sticky;
       top: 0;
       z-index: 100;
@@ -67,49 +69,39 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 14px 0;
+      padding: 12px 0;
       gap: 16px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       font-weight: 800;
-      color: var(--dark);
+      color: var(--white);
       font-size: 1rem;
-      letter-spacing: 0.3px;
-    }
-
-    .brand-icon {
-      width: 38px;
-      height: 38px;
-      background: #fef3c7;
-      color: var(--primary-dark);
-      border-radius: 10px;
-      display: grid;
-      place-items: center;
-      font-size: 1.2rem;
+      letter-spacing: 0.4px;
     }
 
     .brand-sub {
       display: block;
       font-size: 0.72rem;
       font-weight: 600;
-      color: var(--muted);
+      color: var(--cyan);
       letter-spacing: 0.8px;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 22px;
       font-weight: 600;
       font-size: 0.95rem;
+      color: #e2e8f0;
     }
 
     .nav-links a:hover {
-      color: var(--primary-dark);
+      color: #fde047;
     }
 
     .btn {
@@ -123,7 +115,7 @@
       font-size: 0.95rem;
       cursor: pointer;
       border: none;
-      transition: transform 0.15s ease, background 0.15s ease;
+      transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
     }
 
     .btn:active {
@@ -131,18 +123,20 @@
     }
 
     .btn-primary {
-      background: var(--primary);
-      color: var(--dark);
+      background: linear-gradient(135deg, #fde047 0%, #f59e0b 100%);
+      color: var(--navy);
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
     }
 
     .btn-primary:hover {
-      background: var(--primary-dark);
+      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
       color: var(--white);
     }
 
     .btn-whatsapp {
       background: var(--whatsapp);
       color: var(--white);
+      box-shadow: 0 4px 14px rgba(22, 163, 74, 0.3);
     }
 
     .btn-whatsapp:hover {
@@ -150,29 +144,33 @@
     }
 
     .btn-dark {
-      background: var(--dark);
+      background: var(--navy);
       color: var(--white);
     }
 
     .btn-dark:hover {
-      background: #1e293b;
+      background: var(--royal);
     }
 
     .btn-outline {
       background: var(--white);
-      color: var(--dark);
+      color: var(--navy);
       border: 1.5px solid var(--border);
     }
 
     .btn-outline:hover {
-      border-color: var(--dark);
+      border-color: var(--cyan);
+      color: var(--royal);
     }
 
-    /* Hero */
+    /* Hero - Option 1: Amber & Royal Navy */
     .hero {
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      background:
+        radial-gradient(circle at 82% 22%, rgba(56, 189, 248, 0.28), transparent 45%),
+        radial-gradient(circle at 12% 85%, rgba(245, 158, 11, 0.22), transparent 42%),
+        linear-gradient(135deg, #09122c 0%, #1d4ed8 58%, #0f172a 100%);
       color: var(--white);
-      padding: 64px 0;
+      padding: 68px 0;
     }
 
     .hero-grid {
@@ -184,9 +182,10 @@
 
     .badge {
       display: inline-block;
-      background: rgba(245, 158, 11, 0.18);
-      color: #fcd34d;
-      padding: 6px 12px;
+      background: rgba(245, 158, 11, 0.2);
+      border: 1px solid rgba(253, 224, 71, 0.4);
+      color: #fef08a;
+      padding: 6px 14px;
       border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 700;
@@ -194,13 +193,17 @@
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4vw, 3.1rem);
-      line-height: 1.15;
+      font-size: clamp(2.1rem, 4.5vw, 3.25rem);
+      line-height: 1.12;
       margin-bottom: 16px;
+      background: linear-gradient(90deg, #fef08a 0%, #fb923c 50%, #7dd3fc 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
     }
 
     .hero p {
-      color: #cbd5e1;
+      color: #e2e8f0;
       font-size: 1.05rem;
       margin-bottom: 24px;
       max-width: 560px;
@@ -220,21 +223,22 @@
     }
 
     .stat-box {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(9, 18, 44, 0.55);
+      border: 1px solid rgba(56, 189, 248, 0.28);
       padding: 12px;
       border-radius: 10px;
       font-size: 0.85rem;
+      backdrop-filter: blur(6px);
     }
 
     .stat-box strong {
       display: block;
-      color: var(--white);
+      color: #fde047;
       font-size: 0.95rem;
     }
 
     .stat-box span {
-      color: #94a3b8;
+      color: #cbd5e1;
     }
 
     .hero-card {
@@ -242,12 +246,14 @@
       color: var(--dark);
       padding: 26px;
       border-radius: 16px;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+      box-shadow: 0 20px 40px rgba(9, 18, 44, 0.35);
+      border-top: 4px solid var(--amber);
     }
 
     .hero-card h2 {
       font-size: 1.35rem;
       margin-bottom: 6px;
+      color: var(--navy);
     }
 
     .hero-card p {
@@ -272,6 +278,13 @@
       border: 1px solid var(--border);
       font-weight: 700;
       font-size: 0.95rem;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .quick-item:hover {
+      border-color: var(--royal);
+      background: #eff6ff;
+      color: var(--royal);
     }
 
     /* Sections */
@@ -286,7 +299,7 @@
     }
 
     .section-label {
-      color: var(--primary-dark);
+      color: var(--royal);
       font-weight: 800;
       font-size: 0.82rem;
       text-transform: uppercase;
@@ -294,7 +307,7 @@
     }
 
     .section-head h2 {
-      color: var(--dark);
+      color: var(--navy);
       font-size: clamp(1.6rem, 3vw, 2.2rem);
       margin: 6px 0 10px;
     }
@@ -315,12 +328,13 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 24px;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
 
     .service-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.06);
+      border-color: var(--cyan);
+      box-shadow: 0 12px 24px rgba(29, 78, 216, 0.08);
     }
 
     .service-icon {
@@ -330,7 +344,7 @@
     }
 
     .service-card h3 {
-      color: var(--dark);
+      color: var(--navy);
       margin-bottom: 8px;
       font-size: 1.12rem;
     }
@@ -350,6 +364,7 @@
       grid-template-columns: 1fr 1fr;
       gap: 28px;
       align-items: center;
+      border-left: 5px solid var(--royal);
     }
 
     .about-features {
@@ -359,15 +374,15 @@
     }
 
     .feature-pill {
-      background: var(--bg);
-      border: 1px solid var(--border);
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
       padding: 14px;
       border-radius: 12px;
     }
 
     .feature-pill strong {
       display: block;
-      color: var(--dark);
+      color: var(--navy);
       font-size: 0.95rem;
       margin-bottom: 2px;
     }
@@ -392,7 +407,7 @@
     }
 
     .contact-card h3 {
-      color: var(--dark);
+      color: var(--navy);
       margin-bottom: 18px;
       font-size: 1.25rem;
     }
@@ -420,12 +435,12 @@
 
     .info-value {
       font-weight: 700;
-      color: var(--dark);
+      color: var(--navy);
       word-break: break-word;
     }
 
     .info-value a:hover {
-      color: var(--primary-dark);
+      color: var(--royal);
       text-decoration: underline;
     }
 
@@ -437,7 +452,7 @@
       display: block;
       font-size: 0.88rem;
       font-weight: 700;
-      color: var(--dark);
+      color: var(--navy);
       margin-bottom: 6px;
     }
 
@@ -451,6 +466,14 @@
       font-family: inherit;
       font-size: 0.95rem;
       background: var(--bg);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--royal);
+      background: var(--white);
     }
 
     .form-group textarea {
@@ -471,15 +494,21 @@
 
     /* Footer */
     footer {
-      background: var(--dark);
+      background: var(--navy);
       color: #cbd5e1;
       padding: 28px 0;
       text-align: center;
       font-size: 0.9rem;
+      border-top: 2px solid var(--amber);
     }
 
     footer strong {
-      color: var(--white);
+      color: #fde047;
+    }
+
+    footer a:hover {
+      color: var(--cyan);
+      text-decoration: underline;
     }
 
     /* Mobile Responsive */
@@ -524,7 +553,17 @@
   <header>
     <div class="container nav">
       <a href="#" class="brand">
-        <span class="brand-icon">⚡</span>
+        <!-- Custom SVG Logo -->
+        <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-label="Sami Khan Electric Service Logo">
+          <defs>
+            <linearGradient id="boltGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#fde047"/>
+              <stop offset="100%" stop-color="#f97316"/>
+            </linearGradient>
+          </defs>
+          <rect width="48" height="48" rx="12" fill="#172554" stroke="#38bdf8" stroke-width="1.5"/>
+          <path d="M27 6L11 27H23L20 42L37 21H25L27 6Z" fill="url(#boltGrad)"/>
+        </svg>
         <span>
           SAMI KHAN ELECTRIC SERVICE
           <span class="brand-sub">BHIWANDI • THANE</span>
@@ -637,12 +676,12 @@
   </section>
 
   <!-- About -->
-  <section id="about" style="background: #f1f5f9;">
+  <section id="about" style="background: #eff6ff;">
     <div class="container">
       <div class="about-box">
         <div>
           <span class="section-label">About The Service</span>
-          <h2 style="color: var(--dark); margin: 8px 0 12px; font-size: 1.9rem;">One place for your electrical work.</h2>
+          <h2 style="color: var(--navy); margin: 8px 0 12px; font-size: 1.9rem;">One place for your electrical work.</h2>
           <p style="color: var(--muted);">
             Sami Khan Electrician provides a simple and reliable way for customers in Bhiwandi
             to contact a local electrician for electrical repair, installation and maintenance requirements.
@@ -707,7 +746,7 @@
             <span class="info-value">
               Near Ajay Hotel Pirani Pada, Shanti Nagar, Bhiwandi, Thane, Maharashtra
               <br />
-              <a href="https://maps.app.goo.gl/k8aAxAgeVArgsUyf7" target="_blank" rel="noopener" style="color: var(--primary-dark); font-size: 0.9rem;">
+              <a href="https://maps.app.goo.gl/k8aAxAgeVArgsUyf7" target="_blank" rel="noopener" style="color: var(--royal); font-size: 0.9rem;">
                 📍 Open in Google Maps →
               </a>
             </span>
