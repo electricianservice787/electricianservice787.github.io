@@ -5,13 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sami Khan Electric Service | Local Electrician in Bhiwandi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.c<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sami Khan Electric Service | Local Electrician in Bhiwandi</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
@@ -782,511 +775,62 @@
   </section>
 
   <!-- Footer -->
-  <footer class="site-footeom" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-
-  <style>
-    :root {
-      --navy-dark: #071126;
-      --blue-accent: #1d4ed8;
-      --yellow: #facc15;
-      --yellow-dark: #f5b700;
-      --green: #16a34a;
-      --green-hover: #15803d;
-      --bg-light: #f4f7fc;
-      --white: #ffffff;
-      --text-dark: #0f172a;
-      --text-muted: #526075;
-      --border-light: #e2e8f0;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      background: var(--bg-light);
-      color: var(--text-dark);
-      line-height: 1.5;
-      overflow-x: hidden;
-    }
-    a { text-decoration: none; color: inherit; }
-    .container { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-
-    /* Header */
-    .site-header {
-      background: var(--navy-dark);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      position: sticky;
-      top: 0;
-      z-index: 50;
-    }
-    .header-inner {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 12px 0;
-    }
-
-    /* Refined 3D Header Logo */
-    .logo-3d-mini {
-      position: relative;
-      width: 54px;
-      height: 54px;
-      border-radius: 50%;
-      padding: 2px;
-      background: linear-gradient(145deg, #fff6b3, #e0a100, #8a5a00, #ffe57f);
-      box-shadow:
-        0 4px 14px rgba(250, 204, 21, 0.42),
-        0 0 0 1px rgba(255, 240, 170, 0.35),
-        inset 0 1px 3px rgba(255, 255, 255, 0.85);
-      flex-shrink: 0;
-      overflow: hidden;
-      transition: transform 0.35s ease;
-    }
-    .logo-3d-mini:hover { transform: rotateY(22deg) scale(1.06); }
-    .logo-3d-mini svg { width: 100%; height: 100%; border-radius: 50%; display: block; }
-    .logo-3d-mini::after {
-      content: "";
-      position: absolute;
-      inset: -30%;
-      background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.55) 50%, transparent 65%);
-      transform: translateX(-120%) rotate(15deg);
-      animation: miniShine 4.5s ease-in-out infinite;
-      pointer-events: none;
-    }
-    @keyframes miniShine {
-      0%, 65% { transform: translateX(-120%) rotate(15deg); }
-      100% { transform: translateX(130%) rotate(15deg); }
-    }
-
-    .brand-title {
-      color: var(--white);
-      font-size: 1.02rem;
-      font-weight: 800;
-      letter-spacing: 0.4px;
-      line-height: 1.2;
-    }
-    .brand-sub {
-      color: #60a5fa;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 1px;
-      margin-top: 2px;
-    }
-
-    /* Hero Section */
-    .hero {
-      background: radial-gradient(circle at 85% 40%, #1545b5 0%, #0d2b73 45%, #07132c 100%);
-      color: var(--white);
-      padding: 40px 0 48px;
-    }
-    .hero-top-grid {
-      display: grid;
-      grid-template-columns: 1.22fr 0.78fr;
-      gap: 32px;
-      align-items: center;
-      margin-bottom: 32px;
-    }
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(250, 204, 21, 0.45);
-      color: var(--yellow);
-      padding: 8px 16px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 20px;
-    }
-    .hero h1 {
-      font-size: clamp(2.15rem, 5.5vw, 3.2rem);
-      font-weight: 800;
-      line-height: 1.12;
-      color: var(--yellow);
-      margin-bottom: 16px;
-    }
-    .hero-desc {
-      font-size: 1.04rem;
-      color: #e2e8f0;
-      max-width: 560px;
-      line-height: 1.6;
-      margin-bottom: 26px;
-    }
-
-    /* Refined 3D Coin Logo */
-    .logo-3d-stage {
-      perspective: 1100px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 14px 0;
-    }
-    .logo-3d-coin {
-      position: relative;
-      width: min(280px, 76vw);
-      aspect-ratio: 1;
-      border-radius: 50%;
-      transform-style: preserve-3d;
-      animation: float3d 5.5s ease-in-out infinite;
-      cursor: pointer;
-    }
-    .logo-3d-coin::before {
-      content: "";
-      position: absolute;
-      inset: -10px;
-      border-radius: 50%;
-      background: conic-gradient(
-        from 40deg,
-        #7a4d00,
-        #fff5b8,
-        #d89a00,
-        #5e3a00,
-        #ffe378,
-        #c48600,
-        #7a4d00
-      );
-      transform: translateZ(-18px);
-      box-shadow:
-        0 26px 54px rgba(0, 0, 0, 0.62),
-        0 0 48px rgba(250, 204, 21, 0.36);
-    }
-    .logo-3d-rim {
-      position: absolute;
-      inset: -4px;
-      border-radius: 50%;
-      background: linear-gradient(150deg, #fff9cc, #e5a900 45%, #6e4400 85%, #ffe680);
-      transform: translateZ(-7px);
-    }
-    .logo-3d-face {
-      position: relative;
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      overflow: hidden;
-      border: 3px solid #ffe680;
-      background: #fffdf5;
-      transform: translateZ(10px);
-      box-shadow:
-        inset 0 3px 10px rgba(255, 255, 255, 0.9),
-        inset 0 -6px 14px rgba(120, 74, 0, 0.35);
-    }
-    .logo-3d-face svg { width: 100%; height: 100%; display: block; }
-    .logo-3d-shine {
-      position: absolute;
-      inset: 0;
-      border-radius: 50%;
-      background: linear-gradient(
-        112deg,
-        transparent 26%,
-        rgba(255, 255, 255, 0.18) 40%,
-        rgba(255, 255, 255, 0.62) 50%,
-        rgba(255, 255, 255, 0.16) 60%,
-        transparent 74%
-      );
-      transform: translateX(-130%);
-      animation: shineSweep 4.2s ease-in-out infinite;
-      pointer-events: none;
-    }
-
-    @keyframes float3d {
-      0%, 100% { transform: rotateY(-12deg) rotateX(6deg) translateY(0px); }
-      50% { transform: rotateY(12deg) rotateX(-5deg) translateY(-10px); }
-    }
-    @keyframes shineSweep {
-      0%, 58% { transform: translateX(-130%); }
-      100% { transform: translateX(130%); }
-    }
-
-    .hero-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 20px;
-      border-radius: 12px;
-      font-size: 0.96rem;
-      font-weight: 700;
-      cursor: pointer;
-      border: 0;
-      transition: transform 0.15s ease;
-    }
-    .btn:active { transform: scale(0.98); }
-    .btn-yellow { background: linear-gradient(180deg, #ffd43b, #f5b700); color: #0f172a; }
-    .btn-green { background: var(--green); color: var(--white); }
-    .btn-green:hover { background: var(--green-hover); }
-    .btn-white { background: var(--white); color: #0f172a; }
-    .btn-dark { background: var(--navy-dark); color: var(--white); width: 100%; }
-
-    /* Hero Info Boxes */
-    .hero-stats {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-      margin-bottom: 28px;
-    }
-    .stat-card {
-      background: rgba(11, 28, 70, 0.72);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 14px;
-      padding: 16px 18px;
-    }
-    .stat-card strong { display: block; color: var(--yellow); font-size: 0.98rem; font-weight: 700; margin-bottom: 4px; }
-    .stat-card span { display: block; color: #dbeafe; font-size: 0.88rem; }
-
-    /* Quick Contact Card */
-    .quick-card {
-      background: var(--white);
-      color: var(--text-dark);
-      border-radius: 20px;
-      padding: 26px 22px;
-      border-top: 5px solid var(--yellow-dark);
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
-      max-width: 480px;
-    }
-    .quick-card h2 { font-size: 1.4rem; font-weight: 800; margin-bottom: 8px; }
-    .quick-card p { font-size: 0.94rem; color: var(--text-muted); margin-bottom: 18px; }
-    .quick-link {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 16px;
-      border: 1px solid var(--border-light);
-      border-radius: 12px;
-      margin-bottom: 12px;
-      font-weight: 700;
-      font-size: 0.96rem;
-      color: var(--text-dark);
-      background: #fff;
-    }
-    .quick-link:hover { background: #f8fafc; border-color: #cbd5e1; }
-    .quick-link-left { display: inline-flex; align-items: center; gap: 10px; }
-
-    /* Services */
-    .services-section { padding: 58px 0 40px; }
-    .section-head { text-align: center; max-width: 600px; margin: 0 auto 32px; }
-    .eyebrow {
-      color: var(--blue-accent);
-      font-size: 0.82rem;
-      font-weight: 800;
-      letter-spacing: 1.2px;
-      text-transform: uppercase;
-      margin-bottom: 8px;
-      display: block;
-    }
-    .section-head h2 { font-size: clamp(1.75rem, 4.5vw, 2.3rem); font-weight: 800; margin-bottom: 10px; }
-    .section-head p { color: var(--text-muted); font-size: 0.98rem; }
-    .services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-    .service-card {
-      background: var(--white);
-      border: 1px solid var(--border-light);
-      border-radius: 18px;
-      padding: 24px 22px;
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.03);
-    }
-    .service-icon { font-size: 1.8rem; margin-bottom: 12px; display: inline-block; }
-    .service-card h3 { font-size: 1.15rem; font-weight: 800; margin-bottom: 8px; }
-    .service-card p { font-size: 0.93rem; color: var(--text-muted); line-height: 1.55; }
-
-    /* About */
-    .about-section { padding: 20px 0 48px; }
-    .about-card {
-      background: var(--white);
-      border: 1px solid var(--border-light);
-      border-left: 5px solid var(--blue-accent);
-      border-radius: 18px;
-      padding: 28px 24px;
-      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
-    }
-    .about-card h2 { font-size: clamp(1.7rem, 4vw, 2.2rem); font-weight: 800; line-height: 1.2; margin-bottom: 14px; }
-    .about-card > p { color: var(--text-muted); font-size: 0.98rem; line-height: 1.65; margin-bottom: 24px; max-width: 720px; }
-    .about-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-    .about-item {
-      background: #f8fbff;
-      border: 1px solid #dbeafe;
-      border-radius: 14px;
-      padding: 16px 18px;
-    }
-    .about-item strong { display: flex; align-items: center; gap: 8px; font-size: 1rem; font-weight: 700; margin-bottom: 4px; }
-    .about-item span { display: block; font-size: 0.9rem; color: var(--text-muted); }
-
-    /* Contact */
-    .contact-section { padding: 26px 0 56px; }
-    .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
-    .contact-card {
-      background: var(--white);
-      border: 1px solid var(--border-light);
-      border-radius: 18px;
-      padding: 26px 22px;
-      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.03);
-    }
-    .contact-card h3 { font-size: 1.35rem; font-weight: 800; margin-bottom: 18px; }
-    .detail-row { padding: 14px 0; border-bottom: 1px solid var(--border-light); }
-    .detail-row:last-child { border-bottom: 0; padding-bottom: 0; }
-    .detail-label { display: block; font-size: 0.78rem; font-weight: 700; color: var(--text-muted); letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 4px; }
-    .detail-value { font-size: 1.02rem; font-weight: 700; color: var(--text-dark); word-break: break-word; }
-    .map-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; color: var(--blue-accent); font-size: 0.92rem; font-weight: 700; }
-
-    /* Form */
-    .form-group { margin-bottom: 16px; }
-    .form-group label { display: block; font-size: 0.92rem; font-weight: 700; margin-bottom: 7px; }
-    .form-group input, .form-group select, .form-group textarea {
-      width: 100%;
-      padding: 13px 14px;
-      border-radius: 10px;
-      border: 1px solid #cbd5e1;
-      font-family: inherit;
-      font-size: 0.95rem;
-      color: var(--text-dark);
-      background: var(--white);
-    }
-    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
-      outline: 2px solid rgba(29, 78, 216, 0.25);
-      border-color: var(--blue-accent);
-    }
-    .form-actions { display: grid; gap: 12px; margin-top: 8px; }
-    .form-actions .btn { width: 100%; padding: 14px 18px; }
-    #formStatus { margin-top: 10px; font-size: 0.88rem; font-weight: 600; color: #b91c1c; min-height: 18px; }
-
-    /* Footer */
-    .site-footer {
-      background: var(--navy-dark);
-      border-top: 3px solid var(--yellow-dark);
-      color: #dbeafe;
-      text-align: center;
-      padding: 26px 16px;
-      font-size: 0.92rem;
-      line-height: 1.7;
-    }
-    .site-footer strong { color: var(--yellow); }
-    .site-footer a { color: #e2e8f0; }
-
-    @media (max-width: 820px) {
-      .hero-top-grid,
-      .hero-stats,
-      .services-grid,
-      .about-grid,
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-      .logo-3d-stage { order: -1; margin-bottom: 8px; }
-      .quick-card { max-width: 100%; }
-    }
-  </style>
-</head>
-<body>
-
-  <!-- Reusable SVG Logo Definition -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <linearGradient id="goldBandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#fff4b8" />
-        <stop offset="22%" stop-color="#f2b819" />
-        <stop offset="50%" stop-color="#ffe066" />
-        <stop offset="78%" stop-color="#b87800" />
-        <stop offset="100%" stop-color="#ffe98a" />
-      </linearGradient>
-      <radialGradient id="creamCoreGrad" cx="45%" cy="38%" r="62%">
-        <stop offset="0%" stop-color="#ffffff" />
-        <stop offset="70%" stop-color="#fdf8e6" />
-        <stop offset="100%" stop-color="#efe2b3" />
-      </radialGradient>
-      <linearGradient id="boltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#fff3a1" />
-        <stop offset="45%" stop-color="#facc15" />
-        <stop offset="100%" stop-color="#c97d00" />
-      </linearGradient>
-      <path id="topRimPath" d="M 52,200 A 148,148 0 1,1 348,200" />
-      <path id="bottomRimPath" d="M 62,238 A 146,146 0 0,0 338,238" />
-    </defs>
-  </svg>
-
-  <!-- Header with 3D Logo -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="logo-3d-mini" title="Sami Khan Electric Service">
-        <svg viewBox="0 0 400 400" role="img" aria-label="AK Electrician Logo">
-          <circle cx="200" cy="200" r="196" fill="url(#goldBandGrad)" stroke="#091530" stroke-width="5" />
-          <circle cx="200" cy="200" r="165" fill="#091530" />
-          <circle cx="200" cy="200" r="158" fill="url(#creamCoreGrad)" />
-          <text fill="#091530" font-size="25.5" font-weight="900" letter-spacing="2.2">
-            <textPath href="#topRimPath" startOffset="50%" text-anchor="middle">SAMI KHAN ELECTRIC SERVICE</textPath>
-          </text>
-          <path d="M 105,152 Q 200,104 295,152 Q 200,124 105,152 Z" fill="#091530" />
-          <text x="190" y="232" text-anchor="middle" fill="#091530" font-size="112" font-weight="900" font-style="italic" font-family="Georgia, 'Times New Roman', serif">AK</text>
-          <polygon points="274,142 246,204 274,204 252,262 308,192 279,192" fill="url(#boltGrad)" stroke="#091530" stroke-width="4" stroke-linejoin="round" />
-          <rect x="108" y="246" width="184" height="36" rx="6" fill="#091530" />
-          <text x="200" y="271" text-anchor="middle" fill="#ffe26a" font-size="22" font-weight="900" letter-spacing="3">ELECTRICIAN</text>
-          <text fill="#091530" font-size="23" font-weight="900" letter-spacing="1.8">
-            <textPath href="#bottomRimPath" startOffset="50%" text-anchor="middle">BHIWANDI ⚡ THANE</textPath>
-          </text>
-        </svg>
-      </div>
+  <footer class="site-footer">
+    <div class="container">
+      <div><strong>Sami Khan Electric Service</strong> • Bhiwandi, Thane, Maharashtra</div>
       <div>
-        <div class="brand-title">SAMI KHAN ELECTRIC SERVICE</div>
-        <div class="brand-sub">BHIWANDI • THANE</div>
+        Call: <a href="tel:+918459772770">+91 8459772770</a> /
+        <a href="tel:+919552703806">+91 9552703806</a> |
+        <a href="mailto:ELECTRICIANSERVICE787@GMAIL.COM">ELECTRICIANSERVICE787@GMAIL.COM</a>
       </div>
     </div>
-  </header>
+  </footer>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container">
-      <div class="hero-top-grid">
-        <div>
-          <div class="hero-badge">⚡ Local Electrician • Bhiwandi</div>
-          <h1>Power problems? We fix them fast.</h1>
-          <p class="hero-desc">
-            Professional electrical repair, wiring, installation and maintenance for homes, shops and local businesses in Bhiwandi, Thane.
-          </p>
+  <script>
+    function getEnquiryData() {
+      const name = document.getElementById('userName').value.trim();
+      const area = document.getElementById('userArea').value.trim();
+      const workType = document.getElementById('workType').value;
+      const msg = document.getElementById('userMsg').value.trim();
+      const status = document.getElementById('formStatus');
 
-          <div class="hero-buttons">
-            <a href="tel:+918459772770" class="btn btn-yellow">📞 Call Electrician</a>
-            <a href="https://wa.me/918459772770?text=Hello%20Sami%20Khan%20Electric%20Service%2C%20I%20need%20an%20electrician%20in%20Bhiwandi." target="_blank" rel="noopener" class="btn btn-green">💬 WhatsApp</a>
-            <a href="mailto:ELECTRICIANSERVICE787@GMAIL.COM" class="btn btn-white">✉️ Email Us</a>
-          </div>
-        </div>
+      if (!name || !area) {
+        status.textContent = 'Please enter Your Name and Area / Locality in Bhiwandi.';
+        return null;
+      }
 
-        <!-- Large Interactive 3D Coin Logo -->
-        <div class="logo-3d-stage">
-          <div class="logo-3d-coin" id="logoCoin" title="Touch or move to tilt 3D logo">
-            <div class="logo-3d-rim"></div>
-            <div class="logo-3d-face">
-              <svg viewBox="0 0 400 400" role="img" aria-label="AK Electrician 3D Golden Emblem">
-                <circle cx="200" cy="200" r="196" fill="url(#goldBandGrad)" stroke="#091530" stroke-width="5" />
-                <circle cx="200" cy="200" r="165" fill="#091530" />
-                <circle cx="200" cy="200" r="158" fill="url(#creamCoreGrad)" />
-                <text fill="#091530" font-size="25.5" font-weight="900" letter-spacing="2.2">
-                  <textPath href="#topRimPath" startOffset="50%" text-anchor="middle">SAMI KHAN ELECTRIC SERVICE</textPath>
-                </text>
-                <polygon points="44,200 52,192 60,200 52,208" fill="#091530" />
-                <polygon points="340,200 348,192 356,200 348,208" fill="#091530" />
-                <path d="M 105,152 Q 200,104 295,152 Q 200,124 105,152 Z" fill="#091530" />
-                <text x="190" y="232" text-anchor="middle" fill="#091530" font-size="112" font-weight="900" font-style="italic" font-family="Georgia, 'Times New Roman', serif">AK</text>
-                <polygon points="274,142 246,204 274,204 252,262 308,192 279,192" fill="url(#boltGrad)" stroke="#091530" stroke-width="4" stroke-linejoin="round" />
-                <rect x="108" y="246" width="184" height="36" rx="6" fill="#091530" />
-                <text x="200" y="271" text-anchor="middle" fill="#ffe26a" font-size="22" font-weight="900" letter-spacing="3">ELECTRICIAN</text>
-                <text fill="#091530" font-size="23" font-weight="900" letter-spacing="1.8">
-                  <textPath href="#bottomRimPath" startOffset="50%" text-anchor="middle">BHIWANDI ⚡ THANE</textPath>
-                </text>
-              </svg>
-              <div class="logo-3d-shine"></div>
-            </div>
-          </div>
-        </div>
-      </div>
+      status.textContent = '';
+      return { name, area, workType, msg };
+    }
 
-      <div class="hero-stats">
-        <div class="stat-card"><strong>2 Contact Numbers</strong><span>Easy to reach anytime</span></div>
-        <div class="stat-card"><strong>Bhiwandi Local</strong><span>Thane, Maharashtra</span></div>
-        <div class="stat-card"><strong>Quick Enquiry</strong><span>Call, WhatsApp or Email</span></div>
-      </div>
+    document.getElementById('sendWhatsAppBtn').addEventListener('click', () => {
+      const data = getEnquiryData();
+      if (!data) return;
 
-      <div class="quick-card">
-        <h2>Sami Khan Electrician</h2>
-        <p>Electrical service for residential and commercial requirements.</p>
-        <a href="tel:+918459772770" class="quick-link"><span class="quick-link-left">📞 8459772770</span><span>Call →</span></a>
-        <a href="tel:+919552703806" class="quick-link"><span class="quick-link-left">📞 9552703806</span><span>Call →</span></a>
-        <a href="mailto:ELECTRICIANSERVICE787@GMAIL.COM" class="quick-link"><span class="quick-link-left">✉️ Email Direct</span
+      const text =
+        `Hello Sami Khan Electric Service,%0A` +
+        `Name: ${encodeURIComponent(data.name)}%0A` +
+        `Area: ${encodeURIComponent(data.area)}%0A` +
+        `Work Type: ${encodeURIComponent(data.workType)}%0A` +
+        `Message: ${encodeURIComponent(data.msg || 'N/A')}`;
+
+      window.open(`https://wa.me/918459772770?text=${text}`, '_blank', 'noopener');
+    });
+
+    document.getElementById('sendEmailBtn').addEventListener('click', () => {
+      const data = getEnquiryData();
+      if (!data) return;
+
+      const subject = encodeURIComponent(`Electrical Enquiry - ${data.workType} (${data.area})`);
+      const body = encodeURIComponent(
+        `Name: ${data.name}\n` +
+        `Area / Locality: ${data.area}\n` +
+        `Work Type: ${data.workType}\n` +
+        `Problem / Message: ${data.msg || 'N/A'}`
+      );
+
+      window.location.href = `mailto:ELECTRICIANSERVICE787@GMAIL.COM?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
