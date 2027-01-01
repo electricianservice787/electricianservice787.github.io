@@ -10,16 +10,6 @@
   />
   <meta name="theme-color" content="#071126" />
 
-  <!-- Logo as Favicon & Social Preview (upload 1000329705.png as logo.png in repo root) -->
-  <link rel="icon" type="image/png" href="./logo.png" />
-  <meta property="og:title" content="Sami Khan Electric Service | Bhiwandi, Thane" />
-  <meta
-    property="og:description"
-    content="Wiring, repairs & 24-hr emergency in Bhiwandi. Visiting charge: ₹400 local, ₹600 highway."
-  />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="./logo.png" />
-
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -84,30 +74,19 @@
 
     .brand { display: flex; align-items: center; gap: 12px; }
 
-    .logo-circle {
-      width: 52px;
-      height: 52px;
-      border-radius: 50%;
-      border: 2px solid var(--yellow);
-      background: #071126;
-      overflow: hidden;
+    .brand-logo {
+      width: 50px;
+      height: 50px;
+      flex-shrink: 0;
       display: grid;
       place-items: center;
-      flex-shrink: 0;
-    }
-
-    .logo-circle img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transform: scale(1.14); /* Crops outer black frame of circular badge */
-      display: block;
     }
 
     .brand-title { color: var(--white); font-size: 0.98rem; font-weight: 800; line-height: 1.2; }
     .brand-sub { color: #60a5fa; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; margin-top: 2px; }
 
     .header-right { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+
     .header-nav { display: flex; align-items: center; gap: 16px; }
     .header-nav a { color: #dbeafe; font-size: 0.88rem; font-weight: 600; }
     .header-nav a:hover { color: var(--yellow); }
@@ -132,7 +111,10 @@
       cursor: pointer;
     }
 
-    .lang-btn.active { background: var(--yellow); color: var(--text-dark); }
+    .lang-btn.active {
+      background: var(--yellow);
+      color: var(--text-dark);
+    }
 
     /* Hero */
     .hero {
@@ -141,7 +123,13 @@
       padding: 44px 0 54px;
     }
 
-    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.85fr; gap: 26px; align-items: start; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 26px;
+      align-items: start;
+    }
+
     .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
     .badge { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border-radius: 999px; font-size: 0.82rem; font-weight: 700; }
     .badge-yellow { background: rgba(250, 204, 21, 0.14); border: 1px solid rgba(250, 204, 21, 0.5); color: var(--yellow); }
@@ -149,13 +137,23 @@
 
     .hero h1 { font-size: clamp(2rem, 5.2vw, 3.1rem); font-weight: 800; line-height: 1.15; color: var(--yellow); margin-bottom: 14px; }
     .hero-desc { font-size: 1.02rem; color: #e2e8f0; max-width: 590px; margin-bottom: 24px; }
+
     .hero-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
 
     .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 13px 18px; border-radius: 12px; font-size: 0.94rem; font-weight: 700;
-      cursor: pointer; border: 0; transition: transform 0.15s ease, background 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 18px;
+      border-radius: 12px;
+      font-size: 0.94rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 0;
+      transition: transform 0.15s ease, background 0.15s ease;
     }
+
     .btn:active { transform: scale(0.98); }
     .btn-yellow { background: linear-gradient(180deg, #ffd43b, #f5b700); color: var(--text-dark); }
     .btn-green { background: var(--green); color: var(--white); }
@@ -170,22 +168,41 @@
 
     /* Quick Card */
     .quick-card {
-      background: var(--white); color: var(--text-dark); border-radius: 20px;
-      padding: 22px; border-top: 5px solid var(--yellow-dark); box-shadow: var(--shadow-lg);
+      background: var(--white);
+      color: var(--text-dark);
+      border-radius: 20px;
+      padding: 22px;
+      border-top: 5px solid var(--yellow-dark);
+      box-shadow: var(--shadow-lg);
     }
+
     .quick-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
-    .quick-logo { width: 62px; height: 62px; }
     .quick-card h2 { font-size: 1.25rem; font-weight: 800; }
     .quick-card p { font-size: 0.9rem; color: var(--text-muted); }
 
-    .hours-box { background: #f8fafc; border: 1px solid var(--border-light); border-radius: 12px; padding: 12px 14px; margin: 12px 0 14px; font-size: 0.87rem; }
+    .hours-box {
+      background: #f8fafc;
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 12px 0 14px;
+      font-size: 0.87rem;
+    }
+
     .hours-row { display: flex; justify-content: space-between; gap: 10px; padding: 3px 0; }
     .hours-emergency { color: #b91c1c; font-weight: 700; }
 
     .quick-link {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 12px 14px; border: 1px solid var(--border-light); border-radius: 12px;
-      margin-bottom: 9px; font-weight: 700; font-size: 0.92rem; background: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      margin-bottom: 9px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      background: var(--white);
     }
 
     /* Sections */
@@ -195,18 +212,28 @@
     .section-head h2 { font-size: clamp(1.65rem, 3.8vw, 2.2rem); font-weight: 800; margin-bottom: 8px; }
     .section-head p { color: var(--text-muted); font-size: 0.95rem; }
 
+    /* Charges Grid */
     .charges-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-    .charge-card { background: var(--white); border: 1px solid var(--border-light); border-top: 4px solid var(--blue-accent); border-radius: 18px; padding: 24px; box-shadow: var(--shadow-sm); }
+    .charge-card {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      border-top: 4px solid var(--blue-accent);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
     .charge-card.highway { border-top-color: var(--yellow-dark); }
     .charge-price { font-size: 2rem; font-weight: 800; color: var(--text-dark); margin: 8px 0; }
     .charge-card p { color: var(--text-muted); font-size: 0.93rem; }
 
+    /* Services */
     .services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
     .service-card { background: var(--white); border: 1px solid var(--border-light); border-radius: 18px; padding: 22px; box-shadow: var(--shadow-sm); }
     .service-icon { font-size: 1.7rem; margin-bottom: 8px; display: inline-block; }
     .service-card h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 6px; }
     .service-card p { font-size: 0.92rem; color: var(--text-muted); }
 
+    /* About */
     .about-card { background: var(--white); border: 1px solid var(--border-light); border-left: 5px solid var(--blue-accent); border-radius: 18px; padding: 26px 24px; box-shadow: var(--shadow-sm); }
     .about-card h2 { font-size: clamp(1.55rem, 3.5vw, 2rem); font-weight: 800; margin-bottom: 10px; }
     .about-card > p { color: var(--text-muted); margin-bottom: 20px; max-width: 780px; }
@@ -215,11 +242,13 @@
     .about-item strong { display: block; margin-bottom: 3px; }
     .about-item span { font-size: 0.88rem; color: var(--text-muted); }
 
+    /* FAQ */
     .faq-list { display: grid; gap: 12px; max-width: 880px; margin: 0 auto; }
     .faq-item { background: var(--white); border: 1px solid var(--border-light); border-radius: 14px; padding: 16px 18px; }
     .faq-item summary { font-weight: 800; cursor: pointer; }
     .faq-item p { margin-top: 8px; color: var(--text-muted); font-size: 0.93rem; }
 
+    /* Contact */
     .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
     .contact-card { background: var(--white); border: 1px solid var(--border-light); border-radius: 18px; padding: 24px 22px; box-shadow: var(--shadow-sm); }
     .contact-card h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 14px; }
@@ -239,9 +268,11 @@
     .form-actions { display: grid; gap: 10px; }
     #formStatus { margin-top: 10px; font-size: 0.88rem; font-weight: 600; color: #b91c1c; min-height: 20px; }
 
+    /* Footer */
     .site-footer { background: var(--navy-dark); border-top: 3px solid var(--yellow-dark); color: #dbeafe; text-align: center; padding: 28px 16px; margin-top: 40px; font-size: 0.92rem; line-height: 1.75; }
     .site-footer strong { color: var(--yellow); }
 
+    /* Mobile Sticky Bar */
     .mobile-bar { display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: var(--navy-dark); border-top: 1px solid rgba(255,255,255,0.14); padding: 10px 12px; gap: 10px; }
     .mobile-bar a { flex: 1; text-align: center; padding: 11px 10px; border-radius: 10px; font-weight: 800; font-size: 0.92rem; }
 
@@ -259,16 +290,27 @@
 </head>
 <body>
 
+  <!-- Reusable SVG Logo Definition -->
+  <svg width="0" height="0" style="position:absolute;" aria-hidden="true">
+    <defs>
+      <linearGradient id="goldSeal" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#fff0a6" />
+        <stop offset="50%" stop-color="#e5b11b" />
+        <stop offset="100%" stop-color="#9e6d05" />
+      </linearGradient>
+    </defs>
+  </svg>
+
   <!-- Header -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#" class="brand">
-        <div class="logo-circle" aria-hidden="true">
-          <img
-            src="./logo.png"
-            alt="Sami Khan Electric Service Logo"
-            onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'⚡',style:'color:#facc15;font-size:1.5rem;'}));"
-          />
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 100 100" width="50" height="50">
+            <circle cx="50" cy="50" r="47" fill="url(#goldSeal)" />
+            <circle cx="50" cy="50" r="39" fill="#071126" stroke="#facc15" stroke-width="2" />
+            <path d="M56 20 L31 55 H49 L44 80 L70 44 H52 Z" fill="#facc15" />
+          </svg>
         </div>
         <div>
           <div class="brand-title">SAMI KHAN ELECTRIC SERVICE</div>
@@ -338,13 +380,11 @@
       <!-- Quick Card -->
       <aside class="quick-card" aria-label="Quick Contact">
         <div class="quick-brand">
-          <div class="logo-circle quick-logo" aria-hidden="true">
-            <img
-              src="./logo.png"
-              alt="Sami Khan Electric Service Badge"
-              onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'⚡',style:'color:#facc15;font-size:1.7rem;'}));"
-            />
-          </div>
+          <svg viewBox="0 0 100 100" width="56" height="56" aria-hidden="true">
+            <circle cx="50" cy="50" r="47" fill="url(#goldSeal)" />
+            <circle cx="50" cy="50" r="39" fill="#071126" stroke="#facc15" stroke-width="2" />
+            <path d="M56 20 L31 55 H49 L44 80 L70 44 H52 Z" fill="#facc15" />
+          </svg>
           <div>
             <h2 data-i18n="cardTitle">Sami Khan Electrician</h2>
             <p data-i18n="cardSub">Home, shop &amp; highway support</p>
@@ -411,6 +451,427 @@
       </div>
 
       <div class="services-grid">
-        <div class="service-card"><span class="service-icon">💡</span><h3 data-i18n="s1Title">Lights &amp; Fans</h3><p data-i18n="s1Desc">Ceiling fan, exhaust, LED light, and fixture installation, replacement, and fault checking.</p></div>
-        <div class="service-card"><span class="service-icon">🔌</span><h3 data-i18n="s2Title">Wiring &amp; Sockets</h3><p data-i18n="s2Desc">Switchboards, power sockets, MCB/DB points, concealed/open wiring, and upgrades.</p></div>
-        <div class="service-card"><span class="service-icon">🚨</span><h3 data-i18n="s3Title">24-Hr E
+        <div class="service-card">
+          <span class="service-icon">💡</span>
+          <h3 data-i18n="s1Title">Lights &amp; Fans</h3>
+          <p data-i18n="s1Desc">Ceiling fan, exhaust, LED light, and fixture installation, replacement, and fault checking.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🔌</span>
+          <h3 data-i18n="s2Title">Wiring &amp; Sockets</h3>
+          <p data-i18n="s2Desc">Switchboards, power sockets, MCB/DB points, concealed/open wiring, and upgrades.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🚨</span>
+          <h3 data-i18n="s3Title">24-Hr Emergency Repair</h3>
+          <p data-i18n="s3Desc">Rapid response for tripping breakers, sparking sockets, power loss, and short circuits.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🏠</span>
+          <h3 data-i18n="s4Title">Home Electrical</h3>
+          <p data-i18n="s4Desc">Complete electrical fittings, inverter connections, and safety checks for homes.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🏪</span>
+          <h3 data-i18n="s5Title">Shop, Shed &amp; Office</h3>
+          <p data-i18n="s5Desc">Commercial lighting, load balancing, wiring repairs, and highway shed upkeep.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🛠️</span>
+          <h3 data-i18n="s6Title">Preventive Maintenance</h3>
+          <p data-i18n="s6Desc">Routine inspection, loose-connection tightening, and timely part replacement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-card">
+        <span class="eyebrow" data-i18n="aboutEyebrow">About The Service</span>
+        <h2 data-i18n="aboutTitle">One reliable electrician for everyday &amp; urgent work.</h2>
+        <p data-i18n="aboutDesc">
+          Sami Khan Electric Service serves households, shops, offices, and highway sites in Bhiwandi. Regular timing is 9:00 AM – 9:00 PM, with 24-hours emergency support.
+        </p>
+        <div class="about-grid">
+          <div class="about-item"><strong data-i18n="a1">🕘 9:00 AM – 9:00 PM</strong><span data-i18n="a1s">Daily regular hours</span></div>
+          <div class="about-item"><strong data-i18n="a2">🚨 24-Hours Emergency</strong><span data-i18n="a2s">Urgent fault support</span></div>
+          <div class="about-item"><strong data-i18n="a3">💰 ₹400 / ₹600 Visit</strong><span data-i18n="a3s">Bhiwandi / Highway</span></div>
+          <div class="about-item"><strong data-i18n="a4">📍 Shanti Nagar</strong><span data-i18n="a4s">Bhiwandi, Thane</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="faqEyebrow">FAQ</span>
+        <h2 data-i18n="faqTitle">Common Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary data-i18n="q1">What is the visiting charge in Bhiwandi and on the Highway?</summary>
+          <p data-i18n="aFaq1">Bhiwandi local visiting charge is ₹400 and Highway visiting charge is ₹600. Extra material or major repair cost is shared after inspection.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q2">What are your working hours and emergency availability?</summary>
+          <p data-i18n="aFaq2">Regular service runs from 9:00 AM to 9:00 PM daily. Emergency calls are supported 24 hours for urgent faults.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="q3">Can I book directly on WhatsApp?</summary>
+          <p data-i18n="aFaq3">Yes, fill out the enquiry form below or tap WhatsApp to send your name, area, and problem in one click.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="contactEyebrow">Contact</span>
+        <h2 data-i18n="contactTitle">Need an Electrician?</h2>
+        <p data-i18n="contactDesc">Call directly, copy a number, or send an enquiry on WhatsApp or Email.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3 data-i18n="detailsTitle">Contact Details</h3>
+
+          <div class="detail-row">
+            <span class="detail-label" data-i18n="lblPhone1">Phone 1</span>
+            <a href="tel:+918459772770" class="detail-value">+91 8459772770</a>
+            <div class="inline-actions">
+              <button type="button" class="mini-btn" data-copy="+918459772770" data-i18n="btnCopy">Copy</button>
+            </div>
+          </div>
+
+          <div class="detail-row">
+            <span class="detail-label" data-i18n="lblPhone2">Phone 2</span>
+            <a href="tel:+919552703806" class="detail-value">+91 9552703806</a>
+            <div class="inline-actions">
+              <button type="button" class="mini-btn" data-copy="+919552703806" data-i18n="btnCopy">Copy</button>
+            </div>
+          </div>
+
+          <div class="detail-row">
+            <span class="detail-label">Email</span>
+            <a href="mailto:electricianservice787@gmail.com" class="detail-value">electricianservice787@gmail.com</a>
+          </div>
+
+          <div class="detail-row">
+            <span class="detail-label" data-i18n="lblHoursShort">Hours &amp; Charges</span>
+            <div class="detail-value" data-i18n="hoursVal">9:00 AM – 9:00 PM • 24-Hr Emergency • ₹400 / ₹600</div>
+          </div>
+
+          <div class="detail-row">
+            <span class="detail-label" data-i18n="lblAddress">Address</span>
+            <div class="detail-value">Near Ajay Hotel, Pirani Pada, Shanti Nagar, Bhiwandi, Thane, Maharashtra</div>
+            <a href="https://maps.app.goo.gl/MTDbJ8xKVbQa8wM5A" target="_blank" rel="noopener" class="map-link" data-i18n="mapLink">📍 Open in Google Maps →</a>
+          </div>
+          <div id="copyStatus" style="margin-top:8px; font-size:0.84rem; color:#15803d; font-weight:700;"></div>
+        </div>
+
+        <form class="contact-card" id="enquiryForm" novalidate>
+          <h3 data-i18n="formTitle">Send Enquiry</h3>
+
+          <div class="form-group">
+            <label for="userName" data-i18n="fName">Your Name</label>
+            <input type="text" id="userName" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="userArea" data-i18n="fArea">Area / Locality in Bhiwandi or Highway</label>
+            <input type="text" id="userArea" placeholder="e.g., Shanti Nagar, Pirani Pada, Highway" required />
+          </div>
+
+          <div class="form-group">
+            <label for="workType" data-i18n="fType">Work Type</label>
+            <select id="workType">
+              <option value="Bhiwandi Visit (₹400)" data-i18n="optVisitLocal">Bhiwandi Visit (₹400)</option>
+              <option value="Highway Visit (₹600)" data-i18n="optVisitHighway">Highway Visit (₹600)</option>
+              <option value="24-Hr Emergency Repair" data-i18n="optEmergency">24-Hr Emergency Repair</option>
+              <option value="Lights & Fans" data-i18n="optLights">Lights &amp; Fans</option>
+              <option value="Wiring & Sockets" data-i18n="optWiring">Wiring &amp; Sockets</option>
+              <option value="Home Electrical" data-i18n="optHome">Home Electrical</option>
+              <option value="Shop, Shed & Office" data-i18n="optShop">Shop, Shed &amp; Office</option>
+              <option value="Maintenance" data-i18n="optMaint">Maintenance</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="userMsg" data-i18n="fMsg">Problem / Message</label>
+            <textarea id="userMsg" rows="4" placeholder="Briefly describe the electrical issue..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-green" id="sendWhatsAppBtn" data-i18n="btnSendWa">💬 Send on WhatsApp</button>
+            <button type="button" class="btn btn-dark" id="sendEmailBtn" data-i18n="btnSendEmail">✉️ Send via Email</button>
+          </div>
+          <div id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>© 2027 Sami Khan Electric Service</strong> — Bhiwandi, Thane, Maharashtra</p>
+      <p data-i18n="footerHours">Regular Hours: 9:00 AM – 9:00 PM | 24-Hours Emergency | Visiting: ₹400 Bhiwandi, ₹600 Highway</p>
+      <p>
+        <a href="tel:+918459772770">+91 8459772770</a> •
+        <a href="tel:+919552703806">+91 9552703806</a> •
+        <a href="mailto:electricianservice787@gmail.com">electricianservice787@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-bar" aria-label="Quick Actions">
+    <a href="tel:+918459772770" class="btn-yellow" data-i18n="mobCall">📞 Call Now</a>
+    <a
+      href="https://wa.me/918459772770?text=Hello%20Sami%20Khan%20Electric%20Service%2C%20I%20need%20urgent%20electrical%20help%20in%20Bhiwandi."
+      target="_blank"
+      rel="noopener"
+      class="btn-green"
+      data-i18n="mobWa"
+    >💬 WhatsApp</a>
+  </div>
+
+  <script>
+    const translations = {
+      en: {
+        pageTitle: 'Sami Khan Electric Service | Electrician in Bhiwandi, Thane',
+        brandSub: 'BHIWANDI • THANE • 9 AM–9 PM & 24/7 EMERGENCY',
+        navCharges: 'Charges', navServices: 'Services', navFaq: 'FAQ', navContact: 'Contact',
+        badgeLocal: '⚡ Local Electrician • Bhiwandi', badgeEmergency: '🚨 24-Hours Emergency Support',
+        heroTitle: 'Power problems? We fix them fast.',
+        heroDesc: 'Electrical repair, wiring, installation, and maintenance for homes, shops, and highways in Bhiwandi, Thane. Regular hours: 9:00 AM – 9:00 PM, plus 24-hours emergency service.',
+        btnCall: '📞 Call Electrician', btnWa: '💬 WhatsApp', btnCharges: '💰 Visiting Charges',
+        statHours: '9:00 AM – 9:00 PM', statHoursSub: 'Daily regular service',
+        statChargeLocal: '₹400 Bhiwandi Visit', statChargeHighway: '₹600 Highway visit',
+        statEmergency: '24-Hours Emergency', statEmergencySub: 'Short circuit & faults',
+        cardTitle: 'Sami Khan Electrician', cardSub: 'Home, shop & highway support',
+        lblHours: 'Working Hours:', valHours: '9:00 AM – 9:00 PM', lblEmergency: 'Emergency:', valEmergency: '24 Hours Open', lblVisit: 'Visiting Charge:',
+        callAction: 'Call →', btnQuote: 'Get a Free Quote',
+        chargesEyebrow: 'Transparent Visiting Charges', chargesTitle: 'Inspection & Visiting Rates',
+        chargesDesc: 'Clear visiting fee before work starts. Material and major repair quotes are shared after checking.',
+        localTag: 'Bhiwandi City & Local Areas', localTitle: 'Bhiwandi Visiting Charge',
+        localDesc: 'Doorstep fault checking, MCB/switch inspection, and basic diagnosis in Bhiwandi & nearby localities.',
+        highwayTag: 'Highway & Outskirts', highwayTitle: 'Highway Visiting Charge',
+        highwayDesc: 'On-site inspection and urgent electrical support along highway godowns, sheds, and outer stretches.',
+        servicesEyebrow: 'What We Do', servicesTitle: 'Complete Electric Service',
+        servicesDesc: 'Safe wiring, fault finding, and maintenance for residences, shops, and commercial spaces.',
+        s1Title: 'Lights & Fans', s1Desc: 'Ceiling fan, exhaust, LED light, and fixture installation, replacement, and fault checking.',
+        s2Title: 'Wiring & Sockets', s2Desc: 'Switchboards, power sockets, MCB/DB points, concealed/open wiring, and upgrades.',
+        s3Title: '24-Hr Emergency Repair', s3Desc: 'Rapid response for tripping breakers, sparking sockets, power loss, and short circuits.',
+        s4Title: 'Home Electrical', s4Desc: 'Complete electrical fittings, inverter connections, and safety checks for homes.',
+        s5Title: 'Shop, Shed & Office', s5Desc: 'Commercial lighting, load balancing, wiring repairs, and highway shed upkeep.',
+        s6Title: 'Preventive Maintenance', s6Desc: 'Routine inspection, loose-connection tightening, and timely part replacement.',
+        aboutEyebrow: 'About The Service', aboutTitle: 'One reliable electrician for everyday & urgent work.',
+        aboutDesc: 'Sami Khan Electric Service serves households, shops, offices, and highway sites in Bhiwandi. Regular timing is 9:00 AM – 9:00 PM, with 24-hours emergency support.',
+        a1: '🕘 9:00 AM – 9:00 PM', a1s: 'Daily regular hours', a2: '🚨 24-Hours Emergency', a2s: 'Urgent fault support',
+        a3: '💰 ₹400 / ₹600 Visit', a3s: 'Bhiwandi / Highway', a4: '📍 Shanti Nagar', a4s: 'Bhiwandi, Thane',
+        faqEyebrow: 'FAQ', faqTitle: 'Common Questions',
+        q1: 'What is the visiting charge in Bhiwandi and on the Highway?',
+        aFaq1: 'Bhiwandi local visiting charge is ₹400 and Highway visiting charge is ₹600. Extra material or major repair cost is shared after inspection.',
+        q2: 'What are your working hours and emergency availability?',
+        aFaq2: 'Regular service runs from 9:00 AM to 9:00 PM daily. Emergency calls are supported 24 hours for urgent faults.',
+        q3: 'Can I book directly on WhatsApp?',
+        aFaq3: 'Yes, fill out the enquiry form below or tap WhatsApp to send your name, area, and problem in one click.',
+        contactEyebrow: 'Contact', contactTitle: 'Need an Electrician?',
+        contactDesc: 'Call directly, copy a number, or send an enquiry on WhatsApp or Email.',
+        detailsTitle: 'Contact Details', lblPhone1: 'Phone 1', lblPhone2: 'Phone 2', btnCopy: 'Copy', lblHoursShort: 'Hours & Charges',
+        hoursVal: '9:00 AM – 9:00 PM • 24-Hr Emergency • ₹400 / ₹600', lblAddress: 'Address', mapLink: '📍 Open in Google Maps →',
+        formTitle: 'Send Enquiry', fName: 'Your Name', pName: 'Enter your full name',
+        fArea: 'Area / Locality in Bhiwandi or Highway', pArea: 'e.g., Shanti Nagar, Pirani Pada, Highway',
+        fType: 'Work Type', fMsg: 'Problem / Message', pMsg: 'Briefly describe the electrical issue...',
+        optVisitLocal: 'Bhiwandi Visit (₹400)', optVisitHighway: 'Highway Visit (₹600)', optEmergency: '24-Hr Emergency Repair',
+        optLights: 'Lights & Fans', optWiring: 'Wiring & Sockets', optHome: 'Home Electrical', optShop: 'Shop, Shed & Office', optMaint: 'Maintenance',
+        btnSendWa: '💬 Send on WhatsApp', btnSendEmail: '✉️ Send via Email',
+        footerHours: 'Regular Hours: 9:00 AM – 9:00 PM | 24-Hours Emergency | Visiting: ₹400 Bhiwandi, ₹600 Highway',
+        mobCall: '📞 Call Now', mobWa: '💬 WhatsApp', copied: 'Copied: ', reqErr: 'Please enter your name and area.'
+      },
+      hi: {
+        pageTitle: 'सैमी खान इलेक्ट्रिक सर्विस | भिवंडी, ठाणे',
+        brandSub: 'भिवंडी • ठाणे • सुबह 9–रात 9 और 24/7 इमरजेंसी',
+        navCharges: 'चार्ज', navServices: 'सेवाएं', navFaq: 'सवाल', navContact: 'संपर्क',
+        badgeLocal: '⚡ लोकल इलेक्ट्रीशियन • भिवंडी', badgeEmergency: '🚨 24 घंटे इमरजेंसी सेवा',
+        heroTitle: 'बिजली की दिक्कत? तुरंत समाधान।',
+        heroDesc: 'भिवंडी और ठाणे में घर, दुकान और हाईवे के लिए वायरिंग, रिपेयर और मेंटेनेंस। नियमित समय: सुबह 9:00 से रात 9:00 बजे तक, और 24 घंटे इमरजेंसी सेवा।',
+        btnCall: '📞 कॉल करें', btnWa: '💬 व्हाट्सएप', btnCharges: '💰 विजिटिंग चार्ज',
+        statHours: 'सुबह 9 – रात 9', statHoursSub: 'रोज़ाना नियमित सेवा',
+        statChargeLocal: '₹400 भिवंडी विजिट', statChargeHighway: '₹600 हाईवे विजिट',
+        statEmergency: '24 घंटे इमरजेंसी', statEmergencySub: 'शॉर्ट सर्किट व फॉल्ट',
+        cardTitle: 'सैमी खान इलेक्ट्रीशियन', cardSub: 'घर, दुकान और हाईवे सपोर्ट',
+        lblHours: 'काम का समय:', valHours: 'सुबह 9 – रात 9', lblEmergency: 'इमरजेंसी:', valEmergency: '24 घंटे उपलब्ध', lblVisit: 'विजिटिंग चार्ज:',
+        callAction: 'कॉल →', btnQuote: 'फ्री कोटेशन लें',
+        chargesEyebrow: 'साफ विजिटिंग चार्ज', chargesTitle: 'चेकिंग और विजिटिंग रेट',
+        chargesDesc: 'काम शुरू होने से पहले विजिटिंग चार्ज साफ है। मटेरियल या बड़े काम का खर्च जांच के बाद बताया जाएगा।',
+        localTag: 'भिवंडी शहर व आसपास', localTitle: 'भिवंडी विजिटिंग चार्ज',
+        localDesc: 'भिवंडी और नज़दीकी इलाकों में MCB, स्विच, बोर्ड व फॉल्ट चेकिंग।',
+        highwayTag: 'हाईवे व बाहरी क्षेत्र', highwayTitle: 'हाईवे विजिटिंग चार्ज',
+        highwayDesc: 'हाईवे गोदाम, शेड और बाहरी इलाकों में जांच व ज़रूरी इलेक्ट्रिकल सपोर्ट।',
+        servicesEyebrow: 'हमारी सेवाएं', servicesTitle: 'पूरी इलेक्ट्रिक सर्विस',
+        servicesDesc: 'घर, दुकान और ऑफिस के लिए सुरक्षित वायरिंग और रिपेयर।',
+        s1Title: 'लाइट्स और पंखे', s1Desc: 'सीलिंग फैन, एग्जॉस्ट, LED लाइट लगाना, बदलना और चेकिंग।',
+        s2Title: 'वायरिंग और सॉकेट', s2Desc: 'स्विचबोर्ड, पावर सॉकेट, MCB/DB पॉइंट और वायरिंग का काम।',
+        s3Title: '24-घंटे इमरजेंसी रिपेयर', s3Desc: 'MCB ट्रिप होना, स्पार्किंग, लाइट जाना और शॉर्ट सर्किट में तुरंत मदद।',
+        s4Title: 'होम इलेक्ट्रिकल', s4Desc: 'घर की पूरी फिटिंग, इन्वर्टर कनेक्शन और सेफ्टी चेक।',
+        s5Title: 'दुकान, शेड और ऑफिस', s5Desc: 'कमर्शियल लाइटिंग, लोड बैलेंसिंग और हाईवे शेड मेंटेनेंस।',
+        s6Title: 'मेंटेनेंस', s6Desc: 'नियमित जांच, लूज़ कनेक्शन टाइट करना और पार्ट्स बदलना।',
+        aboutEyebrow: 'सेवा के बारे में', aboutTitle: 'रोज़मर्रा और इमरजेंसी काम के लिए भरोसेमंद इलेक्ट्रीशियन।',
+        aboutDesc: 'सैमी खान इलेक्ट्रिक सर्विस भिवंडी व हाईवे पर घर, दुकान और ऑफिस के लिए काम करती है। समय: सुबह 9 से रात 9, इमरजेंसी 24 घंटे।',
+        a1: '🕘 सुबह 9 – रात 9', a1s: 'रोज़ाना समय', a2: '🚨 24 घंटे इमरजेंसी', a2s: 'तुरंत मदद',
+        a3: '💰 ₹400 / ₹600 विजिट', a3s: 'भिवंडी / हाईवे', a4: '📍 शांति नगर', a4s: 'भिवंडी, ठाणे',
+        faqEyebrow: 'FAQ', faqTitle: 'आम सवाल',
+        q1: 'भिवंडी और हाईवे का विजिटिंग चार्ज कितना है?',
+        aFaq1: 'भिवंडी लोकल विजिटिंग चार्ज ₹400 और हाईवे विजिटिंग चार्ज ₹600 है। मटेरियल या बड़े काम का चार्ज जांच के बाद बताया जाएगा।',
+        q2: 'काम का समय और इमरजेंसी कब उपलब्ध है?',
+        aFaq2: 'नियमित सेवा रोज़ सुबह 9:00 से रात 9:00 बजे तक है। इमरजेंसी कॉल 24 घंटे ली जाती है।',
+        q3: 'क्या व्हाट्सएप पर बुकिंग हो सकती है?',
+        aFaq3: 'हाँ, नीचे फॉर्म भरें या व्हाट्सएप बटन दबाकर नाम, इलाका और समस्या भेजें।',
+        contactEyebrow: 'संपर्क', contactTitle: 'इलेक्ट्रीशियन चाहिए?',
+        contactDesc: 'सीधे कॉल करें, नंबर कॉपी करें या व्हाट्सएप/ईमेल पर जानकारी भेजें।',
+        detailsTitle: 'संपर्क विवरण', lblPhone1: 'फ़ोन 1', lblPhone2: 'फ़ोन 2', btnCopy: 'कॉपी', lblHoursShort: 'समय और चार्ज',
+        hoursVal: 'सुबह 9 – रात 9 • 24-घंटे इमरजेंसी • ₹400 / ₹600', lblAddress: 'पता', mapLink: '📍 गूगल मैप में देखें →',
+        formTitle: 'इन्क्वायरी भेजें', fName: 'आपका नाम', pName: 'अपना पूरा नाम लिखें',
+        fArea: 'भिवंडी या हाईवे का इलाका', pArea: 'जैसे: शांति नगर, पिरानी पाड़ा, हाईवे',
+        fType: 'काम का प्रकार', fMsg: 'समस्या / संदेश', pMsg: 'बिजली की समस्या संक्षेप में लिखें...',
+        optVisitLocal: 'भिवंडी विजिट (₹400)', optVisitHighway: 'हाईवे विजिट (₹600)', optEmergency: '24-घंटे इमरजेंसी रिपेयर',
+        optLights: 'लाइट्स और पंखे', optWiring: 'वायरिंग और सॉकेट', optHome: 'होम इलेक्ट्रिकल', optShop: 'दुकान, शेड और ऑफिस', optMaint: 'मेंटेनेंस',
+        btnSendWa: '💬 व्हाट्सएप पर भेजें', btnSendEmail: '✉️ ईमेल से भेजें',
+        footerHours: 'नियमित समय: सुबह 9 – रात 9 | 24 घंटे इमरजेंसी | विजिटिंग: ₹400 भिवंडी, ₹600 हाईवे',
+        mobCall: '📞 कॉल करें', mobWa: '💬 व्हाट्सएप', copied: 'कॉपी हो गया: ', reqErr: 'कृपया अपना नाम और इलाका भरें।'
+      },
+      mr: {
+        pageTitle: 'सामी खान इलेक्ट्रिक सर्व्हिस | भिवंडी, ठाणे',
+        brandSub: 'भिवंडी • ठाणे • सकाळी ९–रात्री ९ आणि २४/७ इमर्जन्सी',
+        navCharges: 'शुल्क', navServices: 'सेवा', navFaq: 'प्रश्न', navContact: 'संपर्क',
+        badgeLocal: '⚡ स्थानिक इलेक्ट्रिशियन • भिवंडी', badgeEmergency: '🚨 २४ तास इमर्जन्सी सेवा',
+        heroTitle: 'वीज समस्या? त्वरित उपाय.',
+        heroDesc: 'भिवंडी व ठाणे येथे घर, दुकाने आणि हायवेसाठी वायरिंग, दुरुस्ती व देखभाल. नियमित वेळ: सकाळी ९:०० ते रात्री ९:००, आणि २४ तास इमर्जन्सी सेवा.',
+        btnCall: '📞 कॉल करा', btnWa: '💬 व्हॉट्सॲप', btnCharges: '💰 व्हिजिटिंग चार्ज',
+        statHours: 'सकाळी ९ – रात्री ९', statHoursSub: 'दररोज नियमित सेवा',
+        statChargeLocal: '₹४०० भिवंडी व्हिजिट', statChargeHighway: '₹६०० हायवे व्हिजिट',
+        statEmergency: '२४ तास इमर्जन्सी', statEmergencySub: 'शॉर्ट सर्किट व बिघाड',
+        cardTitle: 'सामी खान इलेक्ट्रिशियन', cardSub: 'घर, दुकान व हायवे मदत',
+        lblHours: 'कामाची वेळ:', valHours: 'सकाळी ९ – रात्री ९', lblEmergency: 'इमर्जन्सी:', valEmergency: '२४ तास सुरू', lblVisit: 'व्हिजिटिंग चार्ज:',
+        callAction: 'कॉल →', btnQuote: 'मोफत अंदाज घ्या',
+        chargesEyebrow: 'स्पष्ट व्हिजिटिंग चार्ज', chargesTitle: 'तपासणी व व्हिजिटिंग दर',
+        chargesDesc: 'काम सुरू करण्यापूर्वी व्हिजिटिंग शुल्क स्पष्ट आहे. साहित्य किंवा मोठ्या कामाचा खर्च तपासणीनंतर कळवला जातो.',
+        localTag: 'भिवंडी शहर व परिसर', localTitle: 'भिवंडी व्हिजिटिंग चार्ज',
+        localDesc: 'भिवंडी आणि जवळच्या भागात MCB, स्विच, बोर्ड व बिघाड तपासणी.',
+        highwayTag: 'हायवे व बाहेरील भाग', highwayTitle: 'हायवे व्हिजिटिंग चार्ज',
+        highwayDesc: 'हायवे गोदाम, शेड आणि बाहेरील भागात तपासणी व तातडीची इलेक्ट्रिकल मदत.',
+        servicesEyebrow: 'आमच्या सेवा', servicesTitle: 'संपूर्ण इलेक्ट्रिक सेवा',
+        servicesDesc: 'घर, दुकाने आणि कार्यालयांसाठी सुरक्षित वायरिंग व दुरुस्ती.',
+        s1Title: 'लाईट्स व पंखे', s1Desc: 'सिलिंग फॅन, एक्झॉस्ट, LED लाईट बसवणे, बदलणे व तपासणी.',
+        s2Title: 'वायरिंग व सॉकेट', s2Desc: 'स्विचबोर्ड, पॉवर सॉकेट, MCB/DB पॉईंट व वायरिंग दुरुस्ती.',
+        s3Title: '२४-तास इमर्जन्सी दुरुस्ती', s3Desc: 'MCB ट्रिप होणे, स्पार्किंग, वीज जाणे व शॉर्ट सर्किटसाठी त्वरित मदत.',
+        s4Title: 'घरगुती इलेक्ट्रिकल', s4Desc: 'संपूर्ण फिटिंग, इन्व्हर्टर कनेक्शन व सुरक्षितता तपासणी.',
+        s5Title: 'दुकान, शेड व ऑफिस', s5Desc: 'व्यावसायिक लाईटिंग, लोड बॅलन्सिंग व हायवे शेड देखभाल.',
+        s6Title: 'देखभाल (Maintenance)', s6Desc: 'नियमित तपासणी, सैल कनेक्शन घट्ट करणे व सुटे भाग बदलणे.',
+        aboutEyebrow: 'सेवेबद्दल', aboutTitle: 'दररोजच्या व तातडीच्या कामासाठी विश्वासू इलेक्ट्रिशियन.',
+        aboutDesc: 'सामी खान इलेक्ट्रिक सर्व्हिस भिवंडी व हायवेवर घर, दुकाने आणि कार्यालयांसाठी सेवा देते. वेळ: सकाळी ९ ते रात्री ९, इमर्जन्सी २४ तास.',
+        a1: '🕘 सकाळी ९ – रात्री ९', a1s: 'दररोजची वेळ', a2: '🚨 २४ तास इमर्जन्सी', a2s: 'तातडीची मदत',
+        a3: '💰 ₹४०० / ₹६०० व्हिजिट', a3s: 'भिवंडी / हायवे', a4: '📍 शांती नगर', a4s: 'भिवंडी, ठाणे',
+        faqEyebrow: 'FAQ', faqTitle: 'सामान्य प्रश्न',
+        q1: 'भिवंडी आणि हायवेचा व्हिजिटिंग चार्ज किती आहे?',
+        aFaq1: 'भिवंडी स्थानिक व्हिजिटिंग चार्ज ₹४०० आणि हायवे व्हिजिटिंग चार्ज ₹६०० आहे. साहित्याचा खर्च तपासणीनंतर कळवला जातो.',
+        q2: 'कामाची वेळ आणि इमर्जन्सी सेवा कशी आहे?',
+        aFaq2: 'नियमित सेवा दररोज सकाळी ९:०० ते रात्री ९:०० आहे. इमर्जन्सी कॉल २४ तास उपलब्ध आहेत.',
+        q3: 'व्हॉट्सॲपवर थेट बुकिंग करता येते का?',
+        aFaq3: 'होय, खालील फॉर्म भरा किंवा व्हॉट्सॲप बटण दाबून नाव, परिसर व समस्या पाठवा.',
+        contactEyebrow: 'संपर्क', contactTitle: 'इलेक्ट्रिशियन हवा आहे?',
+        contactDesc: 'थेट कॉल करा, नंबर कॉपी करा किंवा व्हॉट्सॲप/ईमेलवर माहिती पाठवा.',
+        detailsTitle: 'संपर्क तपशील', lblPhone1: 'फोन १', lblPhone2: 'फोन २', btnCopy: 'कॉपी', lblHoursShort: 'वेळ व शुल्क',
+        hoursVal: 'सकाळी ९ – रात्री ९ • २४-तास इमर्जन्सी • ₹४०० / ₹६००', lblAddress: 'पत्ता', mapLink: '📍 गुगल मॅपवर पहा →',
+        formTitle: 'चौकशी पाठवा', fName: 'तुमचे नाव', pName: 'तुमचे पूर्ण नाव लिहा',
+        fArea: 'भिवंडी किंवा हायवेतील परिसर', pArea: 'उदा. शांती नगर, पिरानी पाडा, हायवे',
+        fType: 'कामाचा प्रकार', fMsg: 'समस्या / संदेश', pMsg: 'वीज समस्या थोडक्यात लिहा...',
+        optVisitLocal: 'भिवंडी व्हिजिट (₹४००)', optVisitHighway: 'हायवे व्हिजिट (₹६००)', optEmergency: '२४-तास इमर्जन्सी दुरुस्ती',
+        optLights: 'लाईट्स व पंखे', optWiring: 'वायरिंग व सॉकेट', optHome: 'घरगुती इलेक्ट्रिकल', optShop: 'दुकान, शेड व ऑफिस', optMaint: 'देखभाल',
+        btnSendWa: '💬 व्हॉट्सॲपवर पाठवा', btnSendEmail: '✉️ ईमेलने पाठवा',
+        footerHours: 'नियमित वेळ: सकाळी ९ – रात्री ९ | २४ तास इमर्जन्सी | व्हिजिटिंग: ₹४०० भिवंडी, ₹६०० हायवे',
+        mobCall: '📞 कॉल करा', mobWa: '💬 व्हॉट्सॲप', copied: 'कॉपी झाले: ', reqErr: 'कृपया तुमचे नाव आणि परिसर भरा.'
+      }
+    };
+
+    let currentLang = 'en';
+
+    function setLanguage(lang) {
+      const dict = translations[lang] || translations.en;
+      currentLang = translations[lang] ? lang : 'en';
+      document.documentElement.lang = currentLang;
+      document.title = dict.pageTitle;
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) el.textContent = dict[key];
+      });
+
+      const nameInput = document.getElementById('userName');
+      const areaInput = document.getElementById('userArea');
+      const msgInput = document.getElementById('userMsg');
+      if (nameInput) nameInput.placeholder = dict.pName;
+      if (areaInput) areaInput.placeholder = dict.pArea;
+      if (msgInput) msgInput.placeholder = dict.pMsg;
+
+      const btns = document.querySelectorAll('.lang-btn');
+      const order = ['en', 'hi', 'mr'];
+      btns.forEach((btn, idx) => btn.classList.toggle('active', order[idx] === currentLang));
+    }
+
+    const copyStatus = document.getElementById('copyStatus');
+    document.querySelectorAll('[data-copy]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const val = btn.getAttribute('data-copy');
+        try {
+          await navigator.clipboard.writeText(val);
+        } catch {}
+        copyStatus.textContent = (translations[currentLang].copied || 'Copied: ') + val;
+      });
+    });
+
+    const statusEl = document.getElementById('formStatus');
+    const waBtn = document.getElementById('sendWhatsAppBtn');
+    const emailBtn = document.getElementById('sendEmailBtn');
+
+    function getFormData() {
+      const name = document.getElementById('userName').value.trim();
+      const area = document.getElementById('userArea').value.trim();
+      const workType = document.getElementById('workType').value;
+      const msg = document.getElementById('userMsg').value.trim();
+
+      if (!name || !area) {
+        statusEl.textContent = translations[currentLang].reqErr;
+        return null;
+      }
+      statusEl.textContent = '';
+      return { name, area, workType, msg };
+    }
+
+    waBtn.addEventListener('click', () => {
+      const data = getFormData();
+      if (!data) return;
+      const text =
+        `Hello Sami Khan Electric Service,\nName: ${data.name}\nArea: ${data.area}\nWork Type: ${data.workType}\nDetails: ${data.msg || 'Not specified'}`;
+      window.open(`https://wa.me/918459772770?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    });
+
+    emailBtn.addEventListener('click', () => {
+      const data = getFormData();
+      if (!data) return;
+      const subject = `Electrical Enquiry - ${data.workType} (${data.area})`;
+      const body =
+        `Name: ${data.name}\nArea: ${data.area}\nWork Type: ${data.workType}\nDetails: ${data.msg || 'Not specified'}`;
+      window.location.href = `mailto:electricianservice787@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  </script>
+</body>
+</html>
