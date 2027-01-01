@@ -10,6 +10,16 @@
   />
   <meta name="theme-color" content="#071126" />
 
+  <!-- Logo as Favicon & Social Preview (upload 1000329705.png as logo.png in repo root) -->
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <meta property="og:title" content="Sami Khan Electric Service | Bhiwandi, Thane" />
+  <meta
+    property="og:description"
+    content="Wiring, repairs & 24-hr emergency in Bhiwandi. Visiting charge: ₹400 local, ₹600 highway."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./logo.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -74,19 +84,30 @@
 
     .brand { display: flex; align-items: center; gap: 12px; }
 
-    .brand-logo {
-      width: 50px;
-      height: 50px;
-      flex-shrink: 0;
+    .logo-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      border: 2px solid var(--yellow);
+      background: #071126;
+      overflow: hidden;
       display: grid;
       place-items: center;
+      flex-shrink: 0;
+    }
+
+    .logo-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.14); /* Crops outer black frame of circular badge */
+      display: block;
     }
 
     .brand-title { color: var(--white); font-size: 0.98rem; font-weight: 800; line-height: 1.2; }
     .brand-sub { color: #60a5fa; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.6px; margin-top: 2px; }
 
     .header-right { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-
     .header-nav { display: flex; align-items: center; gap: 16px; }
     .header-nav a { color: #dbeafe; font-size: 0.88rem; font-weight: 600; }
     .header-nav a:hover { color: var(--yellow); }
@@ -111,10 +132,7 @@
       cursor: pointer;
     }
 
-    .lang-btn.active {
-      background: var(--yellow);
-      color: var(--text-dark);
-    }
+    .lang-btn.active { background: var(--yellow); color: var(--text-dark); }
 
     /* Hero */
     .hero {
@@ -123,13 +141,7 @@
       padding: 44px 0 54px;
     }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.85fr;
-      gap: 26px;
-      align-items: start;
-    }
-
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.85fr; gap: 26px; align-items: start; }
     .hero-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
     .badge { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border-radius: 999px; font-size: 0.82rem; font-weight: 700; }
     .badge-yellow { background: rgba(250, 204, 21, 0.14); border: 1px solid rgba(250, 204, 21, 0.5); color: var(--yellow); }
@@ -137,23 +149,13 @@
 
     .hero h1 { font-size: clamp(2rem, 5.2vw, 3.1rem); font-weight: 800; line-height: 1.15; color: var(--yellow); margin-bottom: 14px; }
     .hero-desc { font-size: 1.02rem; color: #e2e8f0; max-width: 590px; margin-bottom: 24px; }
-
     .hero-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 18px;
-      border-radius: 12px;
-      font-size: 0.94rem;
-      font-weight: 700;
-      cursor: pointer;
-      border: 0;
-      transition: transform 0.15s ease, background 0.15s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 18px; border-radius: 12px; font-size: 0.94rem; font-weight: 700;
+      cursor: pointer; border: 0; transition: transform 0.15s ease, background 0.15s ease;
     }
-
     .btn:active { transform: scale(0.98); }
     .btn-yellow { background: linear-gradient(180deg, #ffd43b, #f5b700); color: var(--text-dark); }
     .btn-green { background: var(--green); color: var(--white); }
@@ -168,41 +170,22 @@
 
     /* Quick Card */
     .quick-card {
-      background: var(--white);
-      color: var(--text-dark);
-      border-radius: 20px;
-      padding: 22px;
-      border-top: 5px solid var(--yellow-dark);
-      box-shadow: var(--shadow-lg);
+      background: var(--white); color: var(--text-dark); border-radius: 20px;
+      padding: 22px; border-top: 5px solid var(--yellow-dark); box-shadow: var(--shadow-lg);
     }
-
     .quick-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .quick-logo { width: 62px; height: 62px; }
     .quick-card h2 { font-size: 1.25rem; font-weight: 800; }
     .quick-card p { font-size: 0.9rem; color: var(--text-muted); }
 
-    .hours-box {
-      background: #f8fafc;
-      border: 1px solid var(--border-light);
-      border-radius: 12px;
-      padding: 12px 14px;
-      margin: 12px 0 14px;
-      font-size: 0.87rem;
-    }
-
+    .hours-box { background: #f8fafc; border: 1px solid var(--border-light); border-radius: 12px; padding: 12px 14px; margin: 12px 0 14px; font-size: 0.87rem; }
     .hours-row { display: flex; justify-content: space-between; gap: 10px; padding: 3px 0; }
     .hours-emergency { color: #b91c1c; font-weight: 700; }
 
     .quick-link {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 12px 14px;
-      border: 1px solid var(--border-light);
-      border-radius: 12px;
-      margin-bottom: 9px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      background: var(--white);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 12px 14px; border: 1px solid var(--border-light); border-radius: 12px;
+      margin-bottom: 9px; font-weight: 700; font-size: 0.92rem; background: var(--white);
     }
 
     /* Sections */
@@ -212,28 +195,18 @@
     .section-head h2 { font-size: clamp(1.65rem, 3.8vw, 2.2rem); font-weight: 800; margin-bottom: 8px; }
     .section-head p { color: var(--text-muted); font-size: 0.95rem; }
 
-    /* Charges Grid */
     .charges-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-    .charge-card {
-      background: var(--white);
-      border: 1px solid var(--border-light);
-      border-top: 4px solid var(--blue-accent);
-      border-radius: 18px;
-      padding: 24px;
-      box-shadow: var(--shadow-sm);
-    }
+    .charge-card { background: var(--white); border: 1px solid var(--border-light); border-top: 4px solid var(--blue-accent); border-radius: 18px; padding: 24px; box-shadow: var(--shadow-sm); }
     .charge-card.highway { border-top-color: var(--yellow-dark); }
     .charge-price { font-size: 2rem; font-weight: 800; color: var(--text-dark); margin: 8px 0; }
     .charge-card p { color: var(--text-muted); font-size: 0.93rem; }
 
-    /* Services */
     .services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
     .service-card { background: var(--white); border: 1px solid var(--border-light); border-radius: 18px; padding: 22px; box-shadow: var(--shadow-sm); }
     .service-icon { font-size: 1.7rem; margin-bottom: 8px; display: inline-block; }
     .service-card h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 6px; }
     .service-card p { font-size: 0.92rem; color: var(--text-muted); }
 
-    /* About */
     .about-card { background: var(--white); border: 1px solid var(--border-light); border-left: 5px solid var(--blue-accent); border-radius: 18px; padding: 26px 24px; box-shadow: var(--shadow-sm); }
     .about-card h2 { font-size: clamp(1.55rem, 3.5vw, 2rem); font-weight: 800; margin-bottom: 10px; }
     .about-card > p { color: var(--text-muted); margin-bottom: 20px; max-width: 780px; }
@@ -242,13 +215,11 @@
     .about-item strong { display: block; margin-bottom: 3px; }
     .about-item span { font-size: 0.88rem; color: var(--text-muted); }
 
-    /* FAQ */
     .faq-list { display: grid; gap: 12px; max-width: 880px; margin: 0 auto; }
     .faq-item { background: var(--white); border: 1px solid var(--border-light); border-radius: 14px; padding: 16px 18px; }
     .faq-item summary { font-weight: 800; cursor: pointer; }
     .faq-item p { margin-top: 8px; color: var(--text-muted); font-size: 0.93rem; }
 
-    /* Contact */
     .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
     .contact-card { background: var(--white); border: 1px solid var(--border-light); border-radius: 18px; padding: 24px 22px; box-shadow: var(--shadow-sm); }
     .contact-card h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 14px; }
@@ -268,11 +239,9 @@
     .form-actions { display: grid; gap: 10px; }
     #formStatus { margin-top: 10px; font-size: 0.88rem; font-weight: 600; color: #b91c1c; min-height: 20px; }
 
-    /* Footer */
     .site-footer { background: var(--navy-dark); border-top: 3px solid var(--yellow-dark); color: #dbeafe; text-align: center; padding: 28px 16px; margin-top: 40px; font-size: 0.92rem; line-height: 1.75; }
     .site-footer strong { color: var(--yellow); }
 
-    /* Mobile Sticky Bar */
     .mobile-bar { display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: var(--navy-dark); border-top: 1px solid rgba(255,255,255,0.14); padding: 10px 12px; gap: 10px; }
     .mobile-bar a { flex: 1; text-align: center; padding: 11px 10px; border-radius: 10px; font-weight: 800; font-size: 0.92rem; }
 
@@ -290,27 +259,16 @@
 </head>
 <body>
 
-  <!-- Reusable SVG Logo Definition -->
-  <svg width="0" height="0" style="position:absolute;" aria-hidden="true">
-    <defs>
-      <linearGradient id="goldSeal" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#fff0a6" />
-        <stop offset="50%" stop-color="#e5b11b" />
-        <stop offset="100%" stop-color="#9e6d05" />
-      </linearGradient>
-    </defs>
-  </svg>
-
   <!-- Header -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#" class="brand">
-        <div class="brand-logo" aria-hidden="true">
-          <svg viewBox="0 0 100 100" width="50" height="50">
-            <circle cx="50" cy="50" r="47" fill="url(#goldSeal)" />
-            <circle cx="50" cy="50" r="39" fill="#071126" stroke="#facc15" stroke-width="2" />
-            <path d="M56 20 L31 55 H49 L44 80 L70 44 H52 Z" fill="#facc15" />
-          </svg>
+        <div class="logo-circle" aria-hidden="true">
+          <img
+            src="./logo.png"
+            alt="Sami Khan Electric Service Logo"
+            onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'⚡',style:'color:#facc15;font-size:1.5rem;'}));"
+          />
         </div>
         <div>
           <div class="brand-title">SAMI KHAN ELECTRIC SERVICE</div>
@@ -380,11 +338,13 @@
       <!-- Quick Card -->
       <aside class="quick-card" aria-label="Quick Contact">
         <div class="quick-brand">
-          <svg viewBox="0 0 100 100" width="56" height="56" aria-hidden="true">
-            <circle cx="50" cy="50" r="47" fill="url(#goldSeal)" />
-            <circle cx="50" cy="50" r="39" fill="#071126" stroke="#facc15" stroke-width="2" />
-            <path d="M56 20 L31 55 H49 L44 80 L70 44 H52 Z" fill="#facc15" />
-          </svg>
+          <div class="logo-circle quick-logo" aria-hidden="true">
+            <img
+              src="./logo.png"
+              alt="Sami Khan Electric Service Badge"
+              onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'⚡',style:'color:#facc15;font-size:1.7rem;'}));"
+            />
+          </div>
           <div>
             <h2 data-i18n="cardTitle">Sami Khan Electrician</h2>
             <p data-i18n="cardSub">Home, shop &amp; highway support</p>
@@ -451,14 +411,6 @@
       </div>
 
       <div class="services-grid">
-        <div class="service-card">
-          <span class="service-icon">💡</span>
-          <h3 data-i18n="s1Title">Lights &amp; Fans</h3>
-          <p data-i18n="s1Desc">Ceiling fan, exhaust, LED light, and fixture installation, replacement, and fault checking.</p>
-        </div>
-        <div class="service-card">
-          <span class="service-icon">🔌</span>
-          <h3 data-i18n="s2Title">Wiring &amp; Sockets</h3>
-          <p data-i18n="s2Desc">Switchboards, power sockets, MCB/DB points, concealed/open wiring, and upgrades.</p>
-        </div>
-        <div class="serv
+        <div class="service-card"><span class="service-icon">💡</span><h3 data-i18n="s1Title">Lights &amp; Fans</h3><p data-i18n="s1Desc">Ceiling fan, exhaust, LED light, and fixture installation, replacement, and fault checking.</p></div>
+        <div class="service-card"><span class="service-icon">🔌</span><h3 data-i18n="s2Title">Wiring &amp; Sockets</h3><p data-i18n="s2Desc">Switchboards, power sockets, MCB/DB points, concealed/open wiring, and upgrades.</p></div>
+        <div class="service-card"><span class="service-icon">🚨</span><h3 data-i18n="s3Title">24-Hr E
